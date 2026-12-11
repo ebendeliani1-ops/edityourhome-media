@@ -14,7 +14,8 @@
     "1–2 short English lines on screen, Cormorant italic. Never prices, never brand or shop names on screen.",
     "Never start a clip with a manufacturer product shot (Eka's rule).",
     "Bag clips: show the bag as the gift moment. Never say or imply that the branded bag/packaging is free or a selling point; talk about gifting, the season, the feeling.",
-    "Any theme may end with one bag clip just before the end card."
+    "Any theme may end with one bag clip just before the end card.",
+    "2026-12-11: marketing team review removed weak photos (duplicates, clutter, blur, awkward crops). Use only photos listed here."
   ],
   "photos": [
     {
@@ -32,20 +33,6 @@
       "note": "platter centre-right, best pearls shot"
     },
     {
-      "src": "library/photos/pearls/pearls-3.jpg",
-      "theme": "pearls",
-      "orient": "landscape",
-      "x": 0.55,
-      "note": "similar to pearls-2, tighter"
-    },
-    {
-      "src": "library/photos/lemons/lemons-1.jpg",
-      "theme": "lemons",
-      "orient": "portrait",
-      "x": 0.5,
-      "note": "top-down, 4 lemons + leaf"
-    },
-    {
       "src": "library/photos/lemons/lemons-2.jpg",
       "theme": "lemons",
       "orient": "portrait",
@@ -60,13 +47,6 @@
       "note": "close, platter full of berries"
     },
     {
-      "src": "library/photos/berries/berries-2.jpg",
-      "theme": "berries",
-      "orient": "landscape",
-      "x": 0.4,
-      "note": "big platter + corner of second"
-    },
-    {
       "src": "library/photos/berries/berries-3.jpg",
       "theme": "berries",
       "orient": "landscape",
@@ -74,26 +54,11 @@
       "note": "side angle, two sprigs"
     },
     {
-      "src": "library/photos/berries/berries-4.jpg",
-      "theme": "berries",
-      "orient": "landscape",
-      "x": 0.6,
-      "note": "two platters diagonal, red reflections"
-    },
-    {
       "src": "library/photos/berries/berries-5.jpg",
       "theme": "berries",
       "orient": "landscape",
       "x": 0.4,
       "note": "macro, frosted berries"
-    },
-    {
-      "src": "library/photos/berries/berries-6.jpg",
-      "theme": "berries",
-      "orient": "landscape",
-      "x": 0.6,
-      "note": "two platters, wide",
-      "cut_top": 0.14
     },
     {
       "src": "library/photos/berries/berries-7.jpg",
@@ -104,64 +69,10 @@
       "cut_top": 0.14
     },
     {
-      "src": "library/photos/bag/bag-01.jpg",
-      "theme": "bag",
-      "x": 0.56,
-      "note": "tinsel + bag"
-    },
-    {
-      "src": "library/photos/bag/bag-02.jpg",
-      "theme": "bag",
-      "x": 0.56,
-      "note": "tinsel + bag"
-    },
-    {
-      "src": "library/photos/bag/bag-03.jpg",
-      "theme": "bag",
-      "x": 0.55,
-      "note": "tinsel + bag, logo big"
-    },
-    {
       "src": "library/photos/bag/bag-04.jpg",
       "theme": "bag",
       "x": 0.4,
       "note": "tinsel + bag, angled"
-    },
-    {
-      "src": "library/photos/bag/bag-05.jpg",
-      "theme": "bag",
-      "x": 0.42,
-      "note": "tinsel + bag"
-    },
-    {
-      "src": "library/photos/bag/bag-06.jpg",
-      "theme": "bag",
-      "x": 0.4,
-      "note": "tinsel + bag, softer"
-    },
-    {
-      "src": "library/photos/bag/bag-07.jpg",
-      "theme": "bag",
-      "x": 0.45,
-      "note": "white branches + bag"
-    },
-    {
-      "src": "library/photos/bag/bag-08.jpg",
-      "theme": "bag",
-      "x": 0.55,
-      "note": "white branches + bag, pampas behind"
-    },
-    {
-      "src": "library/photos/bag/bag-09.jpg",
-      "theme": "bag",
-      "x": 0.82,
-      "note": "tree + bag"
-    },
-    {
-      "src": "library/photos/bag/bag-10.jpg",
-      "theme": "bag",
-      "x": 0.84,
-      "note": "tree + bag, side"
     },
     {
       "src": "library/photos/bag/bag-11.jpg",
@@ -170,46 +81,16 @@
       "note": "tree + bag, handle"
     },
     {
-      "src": "library/photos/bag/bag-12.jpg",
-      "theme": "bag",
-      "x": 0.82,
-      "note": "tree + bag, handle"
-    },
-    {
-      "src": "library/photos/bag/bag-13.jpg",
-      "theme": "bag",
-      "x": 0.3,
-      "note": "bag under the tree, full view (portrait)"
-    },
-    {
-      "src": "library/photos/bag/bag-14.jpg",
-      "theme": "bag",
-      "x": 0.58,
-      "note": "bag under the tree (portrait)"
-    },
-    {
       "src": "library/photos/bag/bag-15.jpg",
       "theme": "bag",
       "x": 0.62,
       "note": "bag under the tree (portrait)"
     },
     {
-      "src": "library/photos/bag/bag-16.jpg",
-      "theme": "bag",
-      "x": 0.52,
-      "note": "bag + gypsophila"
-    },
-    {
       "src": "library/photos/bag/bag-17.jpg",
       "theme": "bag",
       "x": 0.47,
       "note": "bag + gypsophila"
-    },
-    {
-      "src": "library/photos/bag/bag-18.jpg",
-      "theme": "bag",
-      "x": 0.53,
-      "note": "bag + gypsophila, floral shadow"
     },
     {
       "src": "library/photos/bag/bag-19.jpg",
@@ -224,31 +105,7 @@
       "note": "bag with pearl strands draped over"
     },
     {
-      "src": "library/photos/bag/bag-21.jpg",
-      "theme": "bag",
-      "x": 0.33,
-      "note": "bag with pearl strands draped over"
-    },
-    {
-      "src": "library/photos/bag/bag-22.jpg",
-      "theme": "bag",
-      "x": 0.3,
-      "note": "bag with pearl strands, close (portrait)"
-    },
-    {
-      "src": "library/photos/pearls/pearls-4.jpg",
-      "theme": "pearls",
-      "x": 0.35,
-      "note": "three Ruffle bowls stacked, pearls pouring between"
-    },
-    {
       "src": "library/photos/pearls/pearls-5.jpg",
-      "theme": "pearls",
-      "x": 0.45,
-      "note": "round Ruffle bowl on oak, pearls spilling left"
-    },
-    {
-      "src": "library/photos/pearls/pearls-6.jpg",
       "theme": "pearls",
       "x": 0.45,
       "note": "round Ruffle bowl on oak, pearls spilling left"
@@ -278,18 +135,6 @@
       "note": "nested bowls full of pearls, angled, sparkles"
     },
     {
-      "src": "library/photos/pearls/pearls-11.jpg",
-      "theme": "pearls",
-      "x": 0.5,
-      "note": "nested bowls full of pearls, from above"
-    },
-    {
-      "src": "library/photos/pearls/pearls-12.jpg",
-      "theme": "pearls",
-      "x": 0.62,
-      "note": "bowl of pearls + second bowl edge"
-    },
-    {
       "src": "library/photos/flowers/flowers-1.jpg",
       "theme": "flowers",
       "x": 0.55,
@@ -308,28 +153,10 @@
       "note": "oval platter + gypsophila sprig"
     },
     {
-      "src": "library/photos/flowers/flowers-4.jpg",
-      "theme": "flowers",
-      "x": 0.35,
-      "note": "oval platter side view + gypsophila"
-    },
-    {
-      "src": "library/photos/flowers/flowers-5.jpg",
-      "theme": "flowers",
-      "x": 0.5,
-      "note": "platter + gypsophila, soft focus"
-    },
-    {
       "src": "library/photos/flowers/flowers-6.jpg",
       "theme": "flowers",
       "x": 0.5,
       "note": "macro gypsophila over mirror platter"
-    },
-    {
-      "src": "library/photos/flowers/flowers-7.jpg",
-      "theme": "flowers",
-      "x": 0.35,
-      "note": "gypsophila close, reflections"
     },
     {
       "src": "library/photos/flowers/flowers-8.jpg",
@@ -348,12 +175,6 @@
       "theme": "flowers",
       "x": 0.6,
       "note": "lavender on platter, mirrored reflection"
-    },
-    {
-      "src": "library/photos/flowers/flowers-11.jpg",
-      "theme": "flowers",
-      "x": 0.5,
-      "note": "pampas plume across platter, white surface (portrait)"
     },
     {
       "src": "library/photos/flowers/flowers-12.jpg",
