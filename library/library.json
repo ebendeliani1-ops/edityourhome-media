@@ -1,0 +1,244 @@
+{
+  "about": "EDIT your home — media library of real footage shot by Eka and Nino. Style: quiet luxury, cozy, ivory tones. Product in all items: the Ruffle collection (mirror-polished ruffled oval platter and bowl). Photos are already cleaned (clutter removed). For videos, use cut_top and x from here so gift boxes and fairy lights in the background stay out of frame.",
+  "themes": {
+    "pearls": "Ruffle oval platter with a cream pearl garland spilling onto ivory faux fur. Mood: soft, feminine, quiet luxury.",
+    "lemons": "Ruffle platter with fresh lemons and a leaf. Mood: fresh, everyday table. Do not mix lemons into the disco or berries edits (Eka's rule).",
+    "disco": "Mini mirror disco balls in the Ruffle platter, warm golden reflections. Mood: festive, New Year sparkle.",
+    "berries": "Frosted red berry sprigs in two Ruffle platters on ivory fur. Mood: winter, Christmas, cozy."
+  },
+  "rules": [
+    "One theme per clip by default; pearls + berries or pearls + disco may be combined as 'winter whites'. Lemons stand alone.",
+    "Vertical 1080x1920, 12–17 s, 4–5 clips + end card, crossfades, ivory end card.",
+    "1–2 short English lines on screen, Cormorant italic. Never prices, never brand or shop names on screen.",
+    "Never start a clip with a manufacturer product shot (Eka's rule)."
+  ],
+  "photos": [
+    {
+      "src": "library/photos/pearls/pearls-1.jpg",
+      "theme": "pearls",
+      "orient": "landscape",
+      "x": 0.55,
+      "note": "platter right, pearls trail left"
+    },
+    {
+      "src": "library/photos/pearls/pearls-2.jpg",
+      "theme": "pearls",
+      "orient": "landscape",
+      "x": 0.6,
+      "note": "platter centre-right, best pearls shot"
+    },
+    {
+      "src": "library/photos/pearls/pearls-3.jpg",
+      "theme": "pearls",
+      "orient": "landscape",
+      "x": 0.55,
+      "note": "similar to pearls-2, tighter"
+    },
+    {
+      "src": "library/photos/lemons/lemons-1.jpg",
+      "theme": "lemons",
+      "orient": "portrait",
+      "x": 0.5,
+      "note": "top-down, 4 lemons + leaf"
+    },
+    {
+      "src": "library/photos/lemons/lemons-2.jpg",
+      "theme": "lemons",
+      "orient": "portrait",
+      "x": 0.5,
+      "note": "top-down, platter diagonal"
+    },
+    {
+      "src": "library/photos/berries/berries-1.jpg",
+      "theme": "berries",
+      "orient": "landscape",
+      "x": 0.45,
+      "note": "close, platter full of berries"
+    },
+    {
+      "src": "library/photos/berries/berries-2.jpg",
+      "theme": "berries",
+      "orient": "landscape",
+      "x": 0.4,
+      "note": "big platter + corner of second"
+    },
+    {
+      "src": "library/photos/berries/berries-3.jpg",
+      "theme": "berries",
+      "orient": "landscape",
+      "x": 0.5,
+      "note": "side angle, two sprigs"
+    },
+    {
+      "src": "library/photos/berries/berries-4.jpg",
+      "theme": "berries",
+      "orient": "landscape",
+      "x": 0.6,
+      "note": "two platters diagonal, red reflections"
+    },
+    {
+      "src": "library/photos/berries/berries-5.jpg",
+      "theme": "berries",
+      "orient": "landscape",
+      "x": 0.4,
+      "note": "macro, frosted berries"
+    },
+    {
+      "src": "library/photos/berries/berries-6.jpg",
+      "theme": "berries",
+      "orient": "landscape",
+      "x": 0.6,
+      "note": "two platters, wide",
+      "cut_top": 0.14
+    },
+    {
+      "src": "library/photos/berries/berries-7.jpg",
+      "theme": "berries",
+      "orient": "landscape",
+      "x": 0.6,
+      "note": "two platters, wide, from above",
+      "cut_top": 0.14
+    }
+  ],
+  "videos": [
+    {
+      "src": "library/videos/lemons/lemons-v1.mp4",
+      "theme": "lemons",
+      "dur": 5.4,
+      "cut_top": 0.22,
+      "x": 0.5,
+      "good": [
+        0.3,
+        4.5
+      ]
+    },
+    {
+      "src": "library/videos/disco/disco-v1.mp4",
+      "theme": "disco",
+      "dur": 11.0,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.5,
+        10
+      ],
+      "note": "balls rolling on the mirror base"
+    },
+    {
+      "src": "library/videos/disco/disco-v2-landscape.mp4",
+      "theme": "disco",
+      "dur": 10.2,
+      "cut_top": 0,
+      "x": 0.4,
+      "good": [
+        0.5,
+        9.5
+      ],
+      "note": "landscape 1080p: vertical crop is soft, use max 1 short clip"
+    },
+    {
+      "src": "library/videos/disco/disco-v3.mp4",
+      "theme": "disco",
+      "dur": 9.1,
+      "cut_top": 0.28,
+      "x": 0.5,
+      "good": [
+        0.5,
+        8.5
+      ]
+    },
+    {
+      "src": "library/videos/disco/disco-v4.mp4",
+      "theme": "disco",
+      "dur": 8.9,
+      "cut_top": 0.33,
+      "x": 0.5,
+      "good": [
+        0.5,
+        8.3
+      ]
+    },
+    {
+      "src": "library/videos/disco/disco-v5.mp4",
+      "theme": "disco",
+      "dur": 9.8,
+      "cut_top": 0.24,
+      "x": 0.5,
+      "good": [
+        0.5,
+        9.2
+      ]
+    },
+    {
+      "src": "library/videos/disco/disco-v6.mp4",
+      "theme": "disco",
+      "dur": 5.5,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.3,
+        5.0
+      ],
+      "note": "balls dropping into golden reflection"
+    },
+    {
+      "src": "library/videos/disco/disco-v7-landscape.mp4",
+      "theme": "disco",
+      "dur": 4.0,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.3,
+        3.7
+      ],
+      "note": "landscape 1080p, soft when cropped"
+    },
+    {
+      "src": "library/videos/berries/berries-v1.mp4",
+      "theme": "berries",
+      "dur": 12.4,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.5,
+        12
+      ],
+      "note": "1440p landscape, camera moves across two platters"
+    },
+    {
+      "src": "library/videos/berries/berries-v2.mp4",
+      "theme": "berries",
+      "dur": 8.3,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.5,
+        7.8
+      ]
+    },
+    {
+      "src": "library/videos/berries/berries-v3.mp4",
+      "theme": "berries",
+      "dur": 8.1,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.5,
+        7.6
+      ],
+      "note": "full platter of berries, from above"
+    },
+    {
+      "src": "library/videos/berries/berries-v4.mp4",
+      "theme": "berries",
+      "dur": 10.5,
+      "cut_top": 0,
+      "x": 0.55,
+      "good": [
+        0.5,
+        10
+      ],
+      "note": "platter of berries, slow move"
+    }
+  ]
+}

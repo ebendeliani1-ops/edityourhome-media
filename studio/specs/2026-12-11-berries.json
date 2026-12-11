@@ -1,0 +1,44 @@
+{
+  "out": "posts/drafts/2026-12-11-reel-berries/edit-reel-berries.mp4",
+  "clip_dur": 2.9,
+  "clips": [
+    {
+      "src": "library/videos/berries/berries-v3.mp4",
+      "start": 0.8,
+      "x": 0.5,
+      "text": [
+        "Winter,",
+        "softly frosted."
+      ]
+    },
+    {
+      "src": "library/photos/berries/berries-5.jpg",
+      "x": 0.4,
+      "zoom": "in"
+    },
+    {
+      "src": "library/videos/berries/berries-v4.mp4",
+      "start": 3.0,
+      "x": 0.55
+    },
+    {
+      "src": "library/videos/berries/berries-v1.mp4",
+      "start": 5.0,
+      "x": 0.5,
+      "text": [
+        "Made for slow",
+        "winter evenings"
+      ]
+    },
+    {
+      "src": "library/photos/berries/berries-7.jpg",
+      "x": 0.62,
+      "zoom": "out",
+      "cut_top": 0.14
+    }
+  ],
+  "end": {
+    "line1": "Curated pieces",
+    "line2": "for a cozy home"
+  }
+}

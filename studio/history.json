@@ -1,0 +1,5 @@
+{"reels": [
+  {"date": "2026-12-10", "name": "reel-cozy", "theme": "mixed (AI interiors + product shots)", "texts": ["Slow evenings. Soft light.", "Light that lingers", "Shapes that feel like art", "Quiet corners", "Silver, softly folded", "Moments worth keeping", "A home that feels like you"], "status": "draft"},
+  {"date": "2026-12-11", "name": "reel-ruffle-real", "theme": "disco", "clips": ["disco-v1", "disco-v3", "disco-v6", "disco-v4", "disco-v5"], "texts": ["Silver, softly folded.", "Made to be noticed"], "status": "draft"},
+  {"date": "2026-12-11", "name": "reel-berries", "theme": "berries", "clips": ["berries-v3", "berries-5.jpg", "berries-v4", "berries-v1", "berries-7.jpg"], "texts": ["Winter, softly frosted.", "Made for slow winter evenings"], "status": "draft"}
+]}
