@@ -1,5 +1,87 @@
-{"reels": [
-  {"date": "2026-12-10", "name": "reel-cozy", "theme": "mixed (AI interiors + product shots)", "texts": ["Slow evenings. Soft light.", "Light that lingers", "Shapes that feel like art", "Quiet corners", "Silver, softly folded", "Moments worth keeping", "A home that feels like you"], "status": "draft"},
-  {"date": "2026-12-11", "name": "reel-ruffle-real", "theme": "disco", "clips": ["disco-v1", "disco-v3", "disco-v6", "disco-v4", "disco-v5"], "texts": ["Silver, softly folded.", "Made to be noticed"], "status": "draft"},
-  {"date": "2026-12-11", "name": "reel-berries", "theme": "berries", "clips": ["berries-v3", "berries-5.jpg", "berries-v4", "berries-v1", "berries-7.jpg"], "texts": ["Winter, softly frosted.", "Made for slow winter evenings"], "status": "draft"}
-]}
+{
+ "reels": [
+  {
+   "date": "2026-12-10",
+   "name": "reel-cozy",
+   "theme": "mixed (AI interiors + product shots)",
+   "texts": [
+    "Slow evenings. Soft light.",
+    "Light that lingers",
+    "Shapes that feel like art",
+    "Quiet corners",
+    "Silver, softly folded",
+    "Moments worth keeping",
+    "A home that feels like you"
+   ],
+   "status": "draft"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "reel-ruffle-real",
+   "theme": "disco",
+   "clips": [
+    "disco-v1",
+    "disco-v3",
+    "disco-v6",
+    "disco-v4",
+    "disco-v5"
+   ],
+   "texts": [
+    "Silver, softly folded.",
+    "Made to be noticed"
+   ],
+   "status": "draft"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "reel-berries",
+   "theme": "berries",
+   "clips": [
+    "berries-v3",
+    "berries-5.jpg",
+    "berries-v4",
+    "berries-v1",
+    "berries-7.jpg"
+   ],
+   "texts": [
+    "Winter, softly frosted.",
+    "Made for slow winter evenings"
+   ],
+   "status": "draft"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "reel-pearls",
+   "theme": "pearls",
+   "clips": [
+    {
+     "src": "pearls-v1",
+     "start": 2.0
+    },
+    {
+     "src": "pearls-9.jpg"
+    },
+    {
+     "src": "pearls-v2",
+     "start": 6.0
+    },
+    {
+     "src": "pearls-2.jpg"
+    },
+    {
+     "src": "bag-20.jpg"
+    }
+   ],
+   "texts": [
+    "Softly, in pearl.",
+    "A quiet kind of luxury"
+   ],
+   "end": [
+    "Curated pieces",
+    "for a cozy home"
+   ],
+   "caption": "მარგალიტის რბილი ნათება და ვერცხლის ტალღოვანი ფორმები — მშვიდი ფუფუნება, რომელიც სახლს სითბოს მატებს. ✨\nშეკვეთისთვის მოგვწერეთ 📧\n—\nThe soft glow of pearls and gently ruffled silver — a quiet kind of luxury that makes a home feel warm. ✨\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
+   "status": "draft"
+  }
+ ]
+}
