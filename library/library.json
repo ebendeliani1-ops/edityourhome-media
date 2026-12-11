@@ -4,13 +4,16 @@
     "pearls": "Ruffle oval platter with a cream pearl garland spilling onto ivory faux fur. Mood: soft, feminine, quiet luxury.",
     "lemons": "Ruffle platter with fresh lemons and a leaf. Mood: fresh, everyday table. Do not mix lemons into the disco or berries edits (Eka's rule).",
     "disco": "Mini mirror disco balls in the Ruffle platter, warm golden reflections. Mood: festive, New Year sparkle.",
-    "berries": "Frosted red berry sprigs in two Ruffle platters on ivory fur. Mood: winter, Christmas, cozy."
+    "berries": "Frosted red berry sprigs in two Ruffle platters on ivory fur. Mood: winter, Christmas, cozy.",
+    "bag": "The black EDIT your home gift bag with ivory logo and tissue paper, by the white-and-silver Christmas tree or with dried gypsophila. Mood: gifting, New Year, quiet luxury. Works alone or as the last clip before the end card in any other theme."
   },
   "rules": [
     "One theme per clip by default; pearls + berries or pearls + disco may be combined as 'winter whites'. Lemons stand alone.",
     "Vertical 1080x1920, 12–17 s, 4–5 clips + end card, crossfades, ivory end card.",
     "1–2 short English lines on screen, Cormorant italic. Never prices, never brand or shop names on screen.",
-    "Never start a clip with a manufacturer product shot (Eka's rule)."
+    "Never start a clip with a manufacturer product shot (Eka's rule).",
+    "Bag clips: show the bag as the gift moment. Never say or imply that the branded bag/packaging is free or a selling point; talk about gifting, the season, the feeling.",
+    "Any theme may end with one bag clip just before the end card."
   ],
   "photos": [
     {
@@ -98,6 +101,114 @@
       "x": 0.6,
       "note": "two platters, wide, from above",
       "cut_top": 0.14
+    },
+    {
+      "src": "library/photos/bag/bag-01.jpg",
+      "theme": "bag",
+      "x": 0.56,
+      "note": "tinsel + bag"
+    },
+    {
+      "src": "library/photos/bag/bag-02.jpg",
+      "theme": "bag",
+      "x": 0.56,
+      "note": "tinsel + bag"
+    },
+    {
+      "src": "library/photos/bag/bag-03.jpg",
+      "theme": "bag",
+      "x": 0.55,
+      "note": "tinsel + bag, logo big"
+    },
+    {
+      "src": "library/photos/bag/bag-04.jpg",
+      "theme": "bag",
+      "x": 0.4,
+      "note": "tinsel + bag, angled"
+    },
+    {
+      "src": "library/photos/bag/bag-05.jpg",
+      "theme": "bag",
+      "x": 0.42,
+      "note": "tinsel + bag"
+    },
+    {
+      "src": "library/photos/bag/bag-06.jpg",
+      "theme": "bag",
+      "x": 0.4,
+      "note": "tinsel + bag, softer"
+    },
+    {
+      "src": "library/photos/bag/bag-07.jpg",
+      "theme": "bag",
+      "x": 0.45,
+      "note": "white branches + bag"
+    },
+    {
+      "src": "library/photos/bag/bag-08.jpg",
+      "theme": "bag",
+      "x": 0.55,
+      "note": "white branches + bag, pampas behind"
+    },
+    {
+      "src": "library/photos/bag/bag-09.jpg",
+      "theme": "bag",
+      "x": 0.82,
+      "note": "tree + bag"
+    },
+    {
+      "src": "library/photos/bag/bag-10.jpg",
+      "theme": "bag",
+      "x": 0.84,
+      "note": "tree + bag, side"
+    },
+    {
+      "src": "library/photos/bag/bag-11.jpg",
+      "theme": "bag",
+      "x": 0.82,
+      "note": "tree + bag, handle"
+    },
+    {
+      "src": "library/photos/bag/bag-12.jpg",
+      "theme": "bag",
+      "x": 0.82,
+      "note": "tree + bag, handle"
+    },
+    {
+      "src": "library/photos/bag/bag-13.jpg",
+      "theme": "bag",
+      "x": 0.3,
+      "note": "bag under the tree, full view (portrait)"
+    },
+    {
+      "src": "library/photos/bag/bag-14.jpg",
+      "theme": "bag",
+      "x": 0.58,
+      "note": "bag under the tree (portrait)"
+    },
+    {
+      "src": "library/photos/bag/bag-15.jpg",
+      "theme": "bag",
+      "x": 0.62,
+      "note": "bag under the tree (portrait)"
+    },
+    {
+      "src": "library/photos/bag/bag-16.jpg",
+      "theme": "bag",
+      "x": 0.52,
+      "note": "bag + gypsophila"
+    },
+    {
+      "src": "library/photos/bag/bag-17.jpg",
+      "theme": "bag",
+      "x": 0.47,
+      "note": "bag + gypsophila"
+    },
+    {
+      "src": "library/photos/bag/bag-18.jpg",
+      "theme": "bag",
+      "x": 0.53,
+      "note": "bag + gypsophila, floral shadow"
     }
   ],
   "videos": [
@@ -239,6 +350,30 @@
         10
       ],
       "note": "platter of berries, slow move"
+    },
+    {
+      "src": "library/videos/bag/bag-v1.mp4",
+      "theme": "bag",
+      "dur": 8.3,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.3,
+        7.8
+      ],
+      "note": "hand lifts the bag in front of the tree"
+    },
+    {
+      "src": "library/videos/bag/bag-v2.mp4",
+      "theme": "bag",
+      "dur": 12.2,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.3,
+        11.7
+      ],
+      "note": "hand holds the bag, tree behind, slow"
     }
   ]
 }
