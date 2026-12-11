@@ -1,11 +1,12 @@
 {
   "about": "EDIT your home — media library of real footage shot by Eka and Nino. Style: quiet luxury, cozy, ivory tones. Product in all items: the Ruffle collection (mirror-polished ruffled oval platter and bowl). Photos are already cleaned (clutter removed). For videos, use cut_top and x from here so gift boxes and fairy lights in the background stay out of frame.",
   "themes": {
-    "pearls": "Ruffle oval platter with a cream pearl garland spilling onto ivory faux fur. Mood: soft, feminine, quiet luxury.",
-    "lemons": "Ruffle platter with fresh lemons and a leaf. Mood: fresh, everyday table. Do not mix lemons into the disco or berries edits (Eka's rule).",
+    "pearls": "Ruffle platter and bowls with a cream pearl garland: on ivory faux fur (pearls-1..3) and on a warm oak sideboard against a white wall (pearls-4..12; videos show pearls lowered into the bowl). Mood: soft, feminine, quiet luxury.",
+    "lemons": "Ruffle platter with fresh lemons and a leaf. Mood: fresh, everyday table. Do not mix lemons into the disco or berries edits (Eka's rule). lemons-3 and lemons-v2..v4: two lemons on the oval platter on oak.",
     "disco": "Mini mirror disco balls in the Ruffle platter, warm golden reflections. Mood: festive, New Year sparkle.",
     "berries": "Frosted red berry sprigs in two Ruffle platters on ivory fur. Mood: winter, Christmas, cozy.",
-    "bag": "The black EDIT your home gift bag with ivory logo and tissue paper, by the white-and-silver Christmas tree or with dried gypsophila. Mood: gifting, New Year, quiet luxury. Works alone or as the last clip before the end card in any other theme."
+    "bag": "The black EDIT your home gift bag with ivory logo and tissue paper, by the white-and-silver Christmas tree or with dried gypsophila. Mood: gifting, New Year, quiet luxury. Works alone or as the last clip before the end card in any other theme.",
+    "flowers": "Dried botanicals in Ruffle bowls/platters on warm oak against a white wall: gypsophila, lavender, pampas, a dried bouquet in a glass vase. Mood: quiet, natural, cozy, ivory. Not festive — good all year."
   },
   "rules": [
     "One theme per clip by default; pearls + berries or pearls + disco may be combined as 'winter whites'. Lemons stand alone.",
@@ -209,6 +210,162 @@
       "theme": "bag",
       "x": 0.53,
       "note": "bag + gypsophila, floral shadow"
+    },
+    {
+      "src": "library/photos/bag/bag-19.jpg",
+      "theme": "bag",
+      "x": 0.5,
+      "note": "bag + gypsophila, wide, clean wall"
+    },
+    {
+      "src": "library/photos/bag/bag-20.jpg",
+      "theme": "bag",
+      "x": 0.36,
+      "note": "bag with pearl strands draped over"
+    },
+    {
+      "src": "library/photos/bag/bag-21.jpg",
+      "theme": "bag",
+      "x": 0.33,
+      "note": "bag with pearl strands draped over"
+    },
+    {
+      "src": "library/photos/bag/bag-22.jpg",
+      "theme": "bag",
+      "x": 0.3,
+      "note": "bag with pearl strands, close (portrait)"
+    },
+    {
+      "src": "library/photos/pearls/pearls-4.jpg",
+      "theme": "pearls",
+      "x": 0.35,
+      "note": "three Ruffle bowls stacked, pearls pouring between"
+    },
+    {
+      "src": "library/photos/pearls/pearls-5.jpg",
+      "theme": "pearls",
+      "x": 0.45,
+      "note": "round Ruffle bowl on oak, pearls spilling left"
+    },
+    {
+      "src": "library/photos/pearls/pearls-6.jpg",
+      "theme": "pearls",
+      "x": 0.45,
+      "note": "round Ruffle bowl on oak, pearls spilling left"
+    },
+    {
+      "src": "library/photos/pearls/pearls-7.jpg",
+      "theme": "pearls",
+      "x": 0.6,
+      "note": "nested bowls, pearls spilling right"
+    },
+    {
+      "src": "library/photos/pearls/pearls-8.jpg",
+      "theme": "pearls",
+      "x": 0.6,
+      "note": "nested bowls, pearls spilling right, sparkles"
+    },
+    {
+      "src": "library/photos/pearls/pearls-9.jpg",
+      "theme": "pearls",
+      "x": 0.5,
+      "note": "nested bowls full of pearls, front"
+    },
+    {
+      "src": "library/photos/pearls/pearls-10.jpg",
+      "theme": "pearls",
+      "x": 0.5,
+      "note": "nested bowls full of pearls, angled, sparkles"
+    },
+    {
+      "src": "library/photos/pearls/pearls-11.jpg",
+      "theme": "pearls",
+      "x": 0.5,
+      "note": "nested bowls full of pearls, from above"
+    },
+    {
+      "src": "library/photos/pearls/pearls-12.jpg",
+      "theme": "pearls",
+      "x": 0.62,
+      "note": "bowl of pearls + second bowl edge"
+    },
+    {
+      "src": "library/photos/flowers/flowers-1.jpg",
+      "theme": "flowers",
+      "x": 0.55,
+      "note": "round Ruffle bowl with dried bouquet in glass vase"
+    },
+    {
+      "src": "library/photos/flowers/flowers-2.jpg",
+      "theme": "flowers",
+      "x": 0.5,
+      "note": "dried bouquet in Ruffle bowl, from above, reflection"
+    },
+    {
+      "src": "library/photos/flowers/flowers-3.jpg",
+      "theme": "flowers",
+      "x": 0.4,
+      "note": "oval platter + gypsophila sprig"
+    },
+    {
+      "src": "library/photos/flowers/flowers-4.jpg",
+      "theme": "flowers",
+      "x": 0.35,
+      "note": "oval platter side view + gypsophila"
+    },
+    {
+      "src": "library/photos/flowers/flowers-5.jpg",
+      "theme": "flowers",
+      "x": 0.5,
+      "note": "platter + gypsophila, soft focus"
+    },
+    {
+      "src": "library/photos/flowers/flowers-6.jpg",
+      "theme": "flowers",
+      "x": 0.5,
+      "note": "macro gypsophila over mirror platter"
+    },
+    {
+      "src": "library/photos/flowers/flowers-7.jpg",
+      "theme": "flowers",
+      "x": 0.35,
+      "note": "gypsophila close, reflections"
+    },
+    {
+      "src": "library/photos/flowers/flowers-8.jpg",
+      "theme": "flowers",
+      "x": 0.6,
+      "note": "big gypsophila bunch spilling from platter"
+    },
+    {
+      "src": "library/photos/flowers/flowers-9.jpg",
+      "theme": "flowers",
+      "x": 0.6,
+      "note": "lavender bunch on Ruffle platter, warm light"
+    },
+    {
+      "src": "library/photos/flowers/flowers-10.jpg",
+      "theme": "flowers",
+      "x": 0.6,
+      "note": "lavender on platter, mirrored reflection"
+    },
+    {
+      "src": "library/photos/flowers/flowers-11.jpg",
+      "theme": "flowers",
+      "x": 0.5,
+      "note": "pampas plume across platter, white surface (portrait)"
+    },
+    {
+      "src": "library/photos/flowers/flowers-12.jpg",
+      "theme": "flowers",
+      "x": 0.5,
+      "note": "pampas plume on platter, oak, warm lamp"
+    },
+    {
+      "src": "library/photos/lemons/lemons-3.jpg",
+      "theme": "lemons",
+      "x": 0.5,
+      "note": "two lemons + leaf on oval platter, oak"
     }
   ],
   "videos": [
@@ -374,6 +531,126 @@
         11.7
       ],
       "note": "hand holds the bag, tree behind, slow"
+    },
+    {
+      "src": "library/videos/pearls/pearls-v1.mp4",
+      "theme": "pearls",
+      "dur": 20.6,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.4,
+        20.2
+      ],
+      "note": "pearl strands slowly lowered into the round bowl on oak — strong opener"
+    },
+    {
+      "src": "library/videos/pearls/pearls-v2.mp4",
+      "theme": "pearls",
+      "dur": 18.6,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.4,
+        18.2
+      ],
+      "note": "pearls poured into the bowl, second bowl behind"
+    },
+    {
+      "src": "library/videos/lemons/lemons-v2.mp4",
+      "theme": "lemons",
+      "dur": 5.4,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.4,
+        5.0
+      ],
+      "note": "landscape 4K, two lemons on platter, oak"
+    },
+    {
+      "src": "library/videos/lemons/lemons-v3.mp4",
+      "theme": "lemons",
+      "dur": 7.0,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.4,
+        6.6
+      ],
+      "note": "landscape 4K, lemons, slow move"
+    },
+    {
+      "src": "library/videos/lemons/lemons-v4.mp4",
+      "theme": "lemons",
+      "dur": 8.7,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.4,
+        8.3
+      ],
+      "note": "landscape 4K, lemons, slow move"
+    },
+    {
+      "src": "library/videos/flowers/flowers-v1.mp4",
+      "theme": "flowers",
+      "dur": 10.0,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.4,
+        9.6
+      ],
+      "note": "landscape 4K, dried bouquet in round bowl"
+    },
+    {
+      "src": "library/videos/flowers/flowers-v2.mp4",
+      "theme": "flowers",
+      "dur": 8.3,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.4,
+        7.9
+      ],
+      "note": "landscape 4K, dried bouquet, closer"
+    },
+    {
+      "src": "library/videos/flowers/flowers-v3.mp4",
+      "theme": "flowers",
+      "dur": 10.0,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.4,
+        9.6
+      ],
+      "note": "landscape 4K, dried bouquet, moving"
+    },
+    {
+      "src": "library/videos/other/cloth-v1.mp4",
+      "theme": "other",
+      "dur": 8.1,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.4,
+        7.7
+      ],
+      "note": "landscape 4K, bowl with printed cloth — check before use"
+    },
+    {
+      "src": "library/videos/other/cloth-v2.mp4",
+      "theme": "other",
+      "dur": 15.6,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.4,
+        15.2
+      ],
+      "note": "landscape 1080p, fabric + bowl — check before use"
     }
   ]
 }
