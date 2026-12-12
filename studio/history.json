@@ -83,6 +83,41 @@
       ],
       "caption": "მარგალიტის რბილი ნათება და ვერცხლის ტალღოვანი ფორმები — მშვიდი ფუფუნება, რომელიც სახლს სითბოს მატებს. ✨\nშეკვეთისთვის მოგვწერეთ 📧\n—\nThe soft glow of pearls and gently ruffled silver — a quiet kind of luxury that makes a home feel warm. ✨\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
       "status": "draft"
+    },
+    {
+      "date": "2026-12-12",
+      "name": "reel-lemons",
+      "theme": "lemons",
+      "clips": [
+        {
+          "src": "lemons-v2",
+          "start": 0.8
+        },
+        {
+          "src": "lemons-3.jpg"
+        },
+        {
+          "src": "lemons-v4",
+          "start": 2.5
+        },
+        {
+          "src": "lemons-2.jpg"
+        },
+        {
+          "src": "lemons-v3",
+          "start": 1.5
+        }
+      ],
+      "texts": [
+        "A little brightness",
+        "Simple tables, softly shining"
+      ],
+      "end": [
+        "Curated pieces",
+        "for everyday tables"
+      ],
+      "caption": "ვერცხლის ტალღოვანი ფორმა და დილის სინათლე — მარტივი სუფრა, რომელიც ყოველდღე ნათდება. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nWavy silver and soft morning light — a simple table that brightens every day. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
+      "status": "draft"
     }
   ]
 }

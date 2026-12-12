@@ -1,0 +1,12 @@
+{
+  "out": "posts/drafts/2026-12-12-reel-lemons/edit-reel-lemons.mp4",
+  "clip_dur": 2.9,
+  "clips": [
+    {"src": "library/videos/lemons/lemons-v2.mp4", "start": 0.8, "cut_top": 0, "x": 0.5, "text": ["A little", "brightness"]},
+    {"src": "library/photos/lemons/lemons-3.jpg", "x": 0.5, "zoom": "in"},
+    {"src": "library/videos/lemons/lemons-v4.mp4", "start": 2.5, "cut_top": 0, "x": 0.5},
+    {"src": "library/photos/lemons/lemons-2.jpg", "x": 0.5, "zoom": "out", "text": ["Simple tables,", "softly shining"]},
+    {"src": "library/videos/lemons/lemons-v3.mp4", "start": 1.5, "cut_top": 0, "x": 0.5}
+  ],
+  "end": {"line1": "Curated pieces", "line2": "for everyday tables"}
+}
