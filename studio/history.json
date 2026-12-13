@@ -118,6 +118,41 @@
       ],
       "caption": "ვერცხლის ტალღოვანი ფორმა და დილის სინათლე — მარტივი სუფრა, რომელიც ყოველდღე ნათდება. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nWavy silver and soft morning light — a simple table that brightens every day. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
       "status": "draft"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "reel-winter-whites",
+      "theme": "winter whites (pearls + berries)",
+      "clips": [
+        {
+          "src": "pearls-v1",
+          "start": 9.0
+        },
+        {
+          "src": "berries-v2",
+          "start": 1.0
+        },
+        {
+          "src": "pearls-10.jpg"
+        },
+        {
+          "src": "berries-3.jpg"
+        },
+        {
+          "src": "bag-v2",
+          "start": 3.0
+        }
+      ],
+      "texts": [
+        "Pearl, frost and silver",
+        "The quiet glow of winter"
+      ],
+      "end": [
+        "Curated pieces",
+        "for winter evenings"
+      ],
+      "caption": "მარგალიტისფერი სითეთრე და ვერცხლის ტალღოვანი ფორმა — ზამთრის საღამოების მშვიდი ნათება სახლში. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nPearly whites and wavy silver — the quiet glow of winter evenings at home. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
+      "status": "draft"
     }
   ]
 }

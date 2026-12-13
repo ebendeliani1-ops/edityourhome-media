@@ -1,0 +1,12 @@
+{
+  "out": "posts/drafts/2026-12-13-reel-winter-whites/edit-reel-winter-whites.mp4",
+  "clip_dur": 2.9,
+  "clips": [
+    {"src": "library/videos/pearls/pearls-v1.mp4", "start": 9.0, "x": 0.5, "text": ["Pearl, frost", "and silver"]},
+    {"src": "library/videos/berries/berries-v2.mp4", "start": 1.0, "x": 0.5},
+    {"src": "library/photos/pearls/pearls-10.jpg", "x": 0.5, "zoom": "in"},
+    {"src": "library/photos/berries/berries-3.jpg", "x": 0.5, "zoom": "out", "text": ["The quiet glow", "of winter"]},
+    {"src": "library/videos/bag/bag-v2.mp4", "start": 3.0, "x": 0.5}
+  ],
+  "end": {"line1": "Curated pieces", "line2": "for winter evenings"}
+}
