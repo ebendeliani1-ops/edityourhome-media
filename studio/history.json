@@ -153,6 +153,42 @@
       ],
       "caption": "მარგალიტისფერი სითეთრე და ვერცხლის ტალღოვანი ფორმა — ზამთრის საღამოების მშვიდი ნათება სახლში. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nPearly whites and wavy silver — the quiet glow of winter evenings at home. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
       "status": "draft"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "reel-disco-gold",
+      "theme": "disco",
+      "clips": [
+        {
+          "src": "disco-v6",
+          "start": 0.6
+        },
+        {
+          "src": "disco-v5",
+          "start": 3.2
+        },
+        {
+          "src": "disco-v1",
+          "start": 5.5
+        },
+        {
+          "src": "disco-v4",
+          "start": 2.0
+        },
+        {
+          "src": "bag-19.jpg"
+        }
+      ],
+      "texts": [
+        "Little mirrors, golden light",
+        "Ready for the New Year"
+      ],
+      "end": [
+        "Curated pieces",
+        "for festive evenings"
+      ],
+      "caption": "სარკისებრი ვერცხლი და ოქროსფერი ანარეკლები — საახალწლო საღამოების მშვიდი ბრწყინვალება სახლში. ✨\nშეკვეთისთვის მოგვწერეთ 📧\n—\nMirror-bright silver and golden reflections — a quiet sparkle for New Year evenings at home. ✨\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
+      "status": "draft"
     }
   ]
 }
