@@ -6,7 +6,8 @@
     "disco": "Mini mirror disco balls in the Ruffle platter, warm golden reflections. Mood: festive, New Year sparkle.",
     "berries": "Frosted red berry sprigs in two Ruffle platters on ivory fur. Mood: winter, Christmas, cozy. The frosted red sprigs are artificial decoration (props), not real berries and not for sale: never mention berries in captions or on-screen text; talk about the silver Ruffle pieces and the winter mood.",
     "bag": "The black EDIT your home gift bag with ivory logo and tissue paper, by the white-and-silver Christmas tree or with dried gypsophila. Mood: gifting, New Year, quiet luxury. Works alone or as the last clip before the end card in any other theme.",
-    "flowers": "Dried botanicals in Ruffle bowls/platters on warm oak against a white wall: gypsophila, lavender, pampas, a dried bouquet in a glass vase. Mood: quiet, natural, cozy, ivory. Not festive — good all year."
+    "flowers": "Dried botanicals in Ruffle bowls/platters on warm oak against a white wall: gypsophila, lavender, pampas, a dried bouquet in a glass vase. Mood: quiet, natural, cozy, ivory. Not festive — good all year.",
+    "frames": "Silver-plated photo frames: on an oak-and-black-rod shelf with a trailing plant (frames-1, frames-2 = own photos) and studio shots on warm stone (frames-3, frames-4 = supplier photos, never as opener). The maker's name on the insert card is blurred out. Mood: memories, gifting, quiet luxury."
   },
   "rules": [
     "One theme per clip by default; pearls + berries or pearls + disco may be combined as 'winter whites'. Lemons stand alone.",
@@ -189,6 +190,30 @@
       "theme": "lemons",
       "x": 0.5,
       "note": "two lemons + leaf on oval platter, oak"
+    },
+    {
+      "src": "library/photos/frames/frames-1.jpg",
+      "theme": "frames",
+      "x": 0.52,
+      "note": "own: shelf with plant, frame mid-shelf"
+    },
+    {
+      "src": "library/photos/frames/frames-2.jpg",
+      "theme": "frames",
+      "x": 0.54,
+      "note": "own: close-up of frame on oak, leaf left"
+    },
+    {
+      "src": "library/photos/frames/frames-3.jpg",
+      "theme": "frames",
+      "x": 0.545,
+      "note": "supplier: two frames on stone, padded top/bottom; use zoom null"
+    },
+    {
+      "src": "library/photos/frames/frames-4.jpg",
+      "theme": "frames",
+      "x": 0.5,
+      "note": "supplier: single frame on stone"
     }
   ],
   "videos": [

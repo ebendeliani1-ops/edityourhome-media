@@ -1,0 +1,11 @@
+{
+  "out": "posts/drafts/2026-12-15-reel-silver-frames/edit-reel-silver-frames.mp4",
+  "clip_dur": 3.1,
+  "clips": [
+    {"src": "library/photos/frames/frames-1.jpg", "x": 0.52, "zoom": "in", "text": ["Little stories,", "softly framed"]},
+    {"src": "library/photos/frames/frames-2.jpg", "x": 0.54, "zoom": "out"},
+    {"src": "library/photos/frames/frames-4.jpg", "x": 0.5, "zoom": "in"},
+    {"src": "library/photos/frames/frames-3.jpg", "x": 0.545, "zoom": null, "text": ["Silver around", "your memories"]}
+  ],
+  "end": {"line1": "Curated pieces", "line2": "for treasured moments"}
+}
