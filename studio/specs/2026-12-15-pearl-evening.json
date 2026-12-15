@@ -1,0 +1,12 @@
+{
+  "out": "posts/drafts/2026-12-15-reel-pearl-evening/edit-reel-pearl-evening.mp4",
+  "clip_dur": 2.9,
+  "clips": [
+    {"src": "library/videos/pearls/pearls-v2.mp4", "start": 11.0, "cut_top": 0, "x": 0.5, "text": ["Pearl light,", "slowly poured"]},
+    {"src": "library/photos/pearls/pearls-7.jpg", "x": 0.6, "zoom": "in"},
+    {"src": "library/videos/pearls/pearls-v1.mp4", "start": 14.5, "cut_top": 0, "x": 0.5},
+    {"src": "library/photos/pearls/pearls-1.jpg", "x": 0.55, "zoom": "out", "text": ["Silver that", "holds the glow"]},
+    {"src": "library/photos/bag/bag-17.jpg", "x": 0.47, "zoom": "in"}
+  ],
+  "end": {"line1": "Curated pieces", "line2": "for quiet evenings"}
+}
