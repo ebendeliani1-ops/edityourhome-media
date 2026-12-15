@@ -16,7 +16,7 @@ spec.json:
   "end": {"line1": "Curated pieces", "line2": "for a cozy home"}
 }
 Clip keys: src (video or jpg), start (video seconds), dur, x (0..1 horizontal
-centre of the vertical crop), cut_top (0..1, cut this share from the top
+centre of the vertical crop), xf (optional top-level: crossfade seconds, default 0.45). cut_top (0..1, cut this share from the top
 before cropping; use the value from library.json), zoom ("in"/"out"/null),
 text (1–2 short lines shown over the clip, or null).
 """
@@ -111,7 +111,9 @@ def crop_filter(sw, sh, x, cut_top):
 
 
 def build(spec_path):
+    global XF
     spec = json.load(open(spec_path))
+    XF = spec.get('xf', XF)
     tmp = tempfile.mkdtemp()
     D = spec.get('clip_dur', 2.8)
     parts, durs = [], []
