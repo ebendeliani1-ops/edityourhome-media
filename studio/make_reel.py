@@ -17,7 +17,7 @@ spec.json:
 }
 Clip keys: src (video or jpg), start (video seconds), dur, x (0..1 horizontal
 centre of the vertical crop), xf (optional top-level: crossfade seconds, default 0.45). cut_top (0..1, cut this share from the top
-before cropping; use the value from library.json), zoom ("in"/"out"/null),
+before cropping; use the value from library.json), zoom ("in"/"out"/null), speed (videos only, e.g. 0.5 = half-speed slow motion with frame interpolation),
 text (1–2 short lines shown over the clip, or null).
 """
 import json, os, subprocess, sys, tempfile
@@ -129,7 +129,10 @@ def build(spec_path):
                      f"crop={W}:{H}")
         inputs = (['-ss', str(c.get('start', 0)), '-i', src] if is_video(src)
                   else ['-loop', '1', '-t', str(d), '-i', src])
-        fc = f"[0:v]{base},setsar=1,{GRADE},fps=30,trim=duration={d},setpts=PTS-STARTPTS[b]"
+        sp = c.get('speed', 1) if is_video(src) else 1
+        slow = (f"setpts=(PTS-STARTPTS)/{sp},trim=duration={d + 0.2},minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:vsbmc=1,"
+                if sp != 1 else "")
+        fc = f"[0:v]{base},setsar=1,{slow}{GRADE},fps=30,trim=duration={d},setpts=PTS-STARTPTS[b]"
         if c.get('text'):
             tp = os.path.join(tmp, f't{i}.png')
             text_png(c['text'], tp)

@@ -9,7 +9,8 @@
    "text": [
     "Warm light,",
     "quiet shelves"
-   ]
+   ],
+   "speed": 0.45
   },
   {
    "src": "library/photos/shelf/shelf-3.jpg",
@@ -19,7 +20,8 @@
   {
    "src": "library/videos/shelf/shelf-v2.mp4",
    "start": 1.0,
-   "x": 0.5
+   "x": 0.5,
+   "speed": 0.45
   },
   {
    "src": "library/photos/shelf/shelf-4.jpg",
