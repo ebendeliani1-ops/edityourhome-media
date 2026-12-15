@@ -32,7 +32,7 @@ def center(d, y, t, f, fill, sp=0):
 s = json.load(open(sys.argv[1])); od = os.path.join(ROOT, s['out_dir']); os.makedirs(od, exist_ok=True)
 n = s['name']
 p = fit(s['plain']['src'], s['plain'].get('top', 0.5)); p.save(f'{od}/{n}-1.jpg', quality=94)
-q = p.copy(); d = ImageDraw.Draw(q); y = s.get('size_y', 150)
+q = (fit(s['size']['src'], s['size'].get('top', 0.5)) if 'size' in s else p.copy()); d = ImageDraw.Draw(q); y = s.get('size_y', 150)
 center(d, y, s['size_lines'][0], font('400-italic', 66), INK)
 if len(s['size_lines']) > 1: center(d, y + 82, s['size_lines'][1], font('500-normal', 40), INK, 4)
 q.save(f'{od}/{n}-2.jpg', quality=94)
