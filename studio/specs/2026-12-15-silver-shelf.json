@@ -1,0 +1,43 @@
+{
+ "out": "posts/drafts/2026-12-15-reel-silver-shelf/edit-reel-silver-shelf.mp4",
+ "clip_dur": 2.9,
+ "clips": [
+  {
+   "src": "library/videos/shelf/shelf-v1.mp4",
+   "start": 0.4,
+   "x": 0.5,
+   "text": [
+    "Warm light,",
+    "quiet shelves"
+   ]
+  },
+  {
+   "src": "library/photos/shelf/shelf-3.jpg",
+   "x": 0.45,
+   "zoom": "in"
+  },
+  {
+   "src": "library/videos/shelf/shelf-v2.mp4",
+   "start": 1.0,
+   "x": 0.5
+  },
+  {
+   "src": "library/photos/shelf/shelf-4.jpg",
+   "x": 0.5,
+   "zoom": "out"
+  },
+  {
+   "src": "library/photos/shelf/shelf-5.jpg",
+   "x": 0.45,
+   "zoom": "in",
+   "text": [
+    "Silver, shaped",
+    "like petals"
+   ]
+  }
+ ],
+ "end": {
+  "line1": "Curated pieces",
+  "line2": "for a cozy home"
+ }
+}

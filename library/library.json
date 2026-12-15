@@ -7,7 +7,8 @@
     "berries": "Frosted red berry sprigs in two Ruffle platters on ivory fur. Mood: winter, Christmas, cozy. The frosted red sprigs are artificial decoration (props), not real berries and not for sale: never mention berries in captions or on-screen text; talk about the silver Ruffle pieces and the winter mood.",
     "bag": "The black EDIT your home gift bag with ivory logo and tissue paper, by the white-and-silver Christmas tree or with dried gypsophila. Mood: gifting, New Year, quiet luxury. Works alone or as the last clip before the end card in any other theme.",
     "flowers": "Dried botanicals in Ruffle bowls/platters on warm oak against a white wall: gypsophila, lavender, pampas, a dried bouquet in a glass vase. Mood: quiet, natural, cozy, ivory. Not festive — good all year.",
-    "frames": "Silver-plated photo frames: on an oak-and-black-rod shelf with a trailing plant (frames-1, frames-2 = own photos) and studio shots on warm stone (frames-3, frames-4 = supplier photos, never as opener). The maker's name on the insert card is blurred out. Mood: memories, gifting, quiet luxury."
+    "frames": "Silver-plated photo frames: on an oak-and-black-rod shelf with a trailing plant (frames-1, frames-2 = own photos) and studio shots on warm stone (frames-3, frames-4 = supplier photos, never as opener). The maker's name on the insert card is blurred out. Mood: memories, gifting, quiet luxury.",
+    "shelf": "Eka's own shelf footage (15.12): oak shelves with black rods and a trailing plant, polished petal-shaped vase, wavy silver hurricane lantern with ivory candle, silver-plated 5x7 frame (maker's name on the insert card) with pearls, and a warm-lit oak cabinet. Mood: warm, natural, quiet luxury."
   },
   "rules": [
     "One theme per clip by default; pearls + berries or pearls + disco may be combined as 'winter whites'. Lemons stand alone.",
@@ -214,6 +215,36 @@
       "theme": "frames",
       "x": 0.5,
       "note": "supplier: single frame on stone"
+    },
+    {
+      "src": "library/photos/shelf/shelf-1.jpg",
+      "theme": "shelf",
+      "x": 0.55,
+      "note": "wide shelf: lantern, frame, vase, plant (decor plate + blue vase at right edge)"
+    },
+    {
+      "src": "library/photos/shelf/shelf-2.jpg",
+      "theme": "shelf",
+      "x": 0.5,
+      "note": "petal vase behind vine, pearls left"
+    },
+    {
+      "src": "library/photos/shelf/shelf-3.jpg",
+      "theme": "shelf",
+      "x": 0.45,
+      "note": "lantern with candle behind leaves"
+    },
+    {
+      "src": "library/photos/shelf/shelf-4.jpg",
+      "theme": "shelf",
+      "x": 0.5,
+      "note": "frame with pearls in warm oak cabinet"
+    },
+    {
+      "src": "library/photos/shelf/shelf-5.jpg",
+      "theme": "shelf",
+      "x": 0.45,
+      "note": "petal vase in warm oak cabinet"
     }
   ],
   "videos": [
@@ -499,6 +530,42 @@
         15.2
       ],
       "note": "landscape 1080p, fabric + bowl — check before use"
+    },
+    {
+      "src": "library/videos/shelf/shelf-v1.mp4",
+      "theme": "shelf",
+      "dur": 5.5,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.3,
+        5.1
+      ],
+      "note": "upright 1080x1920; tilt up the shelf: vase, frame, lantern, plant"
+    },
+    {
+      "src": "library/videos/shelf/shelf-v2.mp4",
+      "theme": "shelf",
+      "dur": 5.4,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.3,
+        5.0
+      ],
+      "note": "upright 1080x1920; slow orbit around lantern with candle, oak cabinet"
+    },
+    {
+      "src": "library/videos/shelf/shelf-v3.mp4",
+      "theme": "shelf",
+      "dur": 7.1,
+      "cut_top": 0,
+      "x": 0.5,
+      "good": [
+        0.3,
+        6.699999999999999
+      ],
+      "note": "upright 1080x1920; tilt down warm cabinet: vase, frame, lantern; LED strip visible at times"
     }
   ]
 }

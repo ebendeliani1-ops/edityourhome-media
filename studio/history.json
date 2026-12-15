@@ -252,6 +252,40 @@
       ],
       "caption": "მოვერცხლილი ჩარჩოები იმ წამებისთვის, რომლებიც გულთან ახლოს გინდა — მშვიდი ნათება თაროზე, მაგიდაზე ან საჩუქრად საყვარელი ადამიანისთვის. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nSilver-plated frames for the moments you hold close — a quiet glow on a shelf, a desk, or as a gift for someone dear. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
       "status": "dropped 2026-12-15: Eka wants a carousel instead"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "reel-silver-shelf",
+      "theme": "shelf",
+      "clips": [
+        {
+          "src": "shelf-v1",
+          "start": 0.4
+        },
+        {
+          "src": "shelf-3.jpg"
+        },
+        {
+          "src": "shelf-v2",
+          "start": 1.0
+        },
+        {
+          "src": "shelf-4.jpg"
+        },
+        {
+          "src": "shelf-5.jpg"
+        }
+      ],
+      "texts": [
+        "Warm light, quiet shelves",
+        "Silver, shaped like petals"
+      ],
+      "end": [
+        "Curated pieces",
+        "for a cozy home"
+      ],
+      "caption": "ფურცლებივით გაშლილი ვერცხლი, სანთლის თბილი შუქი და მშვიდი თაროები — პატარა დეტალები, რომლებიც სახლს სითბოს მატებს. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nSilver that opens like petals, warm candlelight and quiet shelves — small details that make a home feel warm. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
+      "status": "draft"
     }
   ],
   "carousels": [
