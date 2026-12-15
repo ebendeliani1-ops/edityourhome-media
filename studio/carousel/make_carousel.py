@@ -31,11 +31,15 @@ def center(d, y, t, f, fill, sp=0):
 
 s = json.load(open(sys.argv[1])); od = os.path.join(ROOT, s['out_dir']); os.makedirs(od, exist_ok=True)
 n = s['name']
-p = fit(s['plain']['src'], s['plain'].get('top', 0.5)); p.save(f'{od}/{n}-1.jpg', quality=94)
-q = (fit(s['size']['src'], s['size'].get('top', 0.5)) if 'size' in s else p.copy()); d = ImageDraw.Draw(q); y = s.get('size_y', 150)
-center(d, y, s['size_lines'][0], font('400-italic', 66), INK)
-if len(s['size_lines']) > 1: center(d, y + 82, s['size_lines'][1], font('500-normal', 40), INK, 4)
-q.save(f'{od}/{n}-2.jpg', quality=94)
+def label(img, lines, y):
+    d = ImageDraw.Draw(img)
+    if lines: center(d, y, lines[0], font('400-italic', 66), INK)
+    if len(lines) > 1: center(d, y + 82, lines[1], font('500-normal', 40), INK, 4)
+    return img
+p = fit(s['plain']['src'], s['plain'].get('top', 0.5))
+label(p.copy(), s.get('plain_lines', []), s.get('plain_y', 75)).save(f'{od}/{n}-1.jpg', quality=94)
+q = fit(s['size']['src'], s['size'].get('top', 0.5)) if 'size' in s else p.copy()
+label(q, s.get('size_lines', []), s.get('size_y', 150)).save(f'{od}/{n}-2.jpg', quality=94)
 fit(s['styled']['src'], s['styled'].get('top', 0.5)).save(f'{od}/{n}-3.jpg', quality=94)
 b = Image.new('RGB', (W, H), IVORY); d = ImageDraw.Draw(b)
 center(d, 420, 'by', font('400-italic', 64), INK)
