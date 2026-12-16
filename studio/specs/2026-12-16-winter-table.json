@@ -1,0 +1,12 @@
+{
+  "out": "posts/drafts/2026-12-16-reel-winter-table/edit-reel-winter-table.mp4",
+  "clip_dur": 3.0,
+  "clips": [
+    {"src": "library/videos/berries/berries-v2.mp4", "start": 4.2, "x": 0.5, "text": ["Silver, dressed", "for winter"]},
+    {"src": "library/photos/berries/berries-1.jpg", "x": 0.45, "zoom": "in"},
+    {"src": "library/videos/berries/berries-v1.mp4", "start": 6.5, "x": 0.5},
+    {"src": "library/videos/berries/berries-v4.mp4", "start": 5.5, "x": 0.55, "text": ["Evenings worth", "lingering over"]},
+    {"src": "library/photos/bag/bag-11.jpg", "x": 0.82, "zoom": "out"}
+  ],
+  "end": {"line1": "Curated pieces", "line2": "for the winter table"}
+}

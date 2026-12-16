@@ -287,6 +287,41 @@
       "caption": "ფურცლებივით გაშლილი ვერცხლი, სანთლის თბილი შუქი და მშვიდი თაროები — პატარა დეტალები, რომლებიც სახლს სითბოს მატებს. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nSilver that opens like petals, warm candlelight and quiet shelves — small details that make a home feel warm. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
       "status": "draft",
       "pace": "slowed at Eka request: 3.7 s clips, 0.8 s crossfades, both videos at 0.45x slow motion, 17.3 s"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "reel-winter-table",
+      "theme": "berries",
+      "clips": [
+        {
+          "src": "berries-v2",
+          "start": 4.2
+        },
+        {
+          "src": "berries-1.jpg"
+        },
+        {
+          "src": "berries-v1",
+          "start": 6.5
+        },
+        {
+          "src": "berries-v4",
+          "start": 5.5
+        },
+        {
+          "src": "bag-11.jpg"
+        }
+      ],
+      "texts": [
+        "Silver, dressed for winter",
+        "Evenings worth lingering over"
+      ],
+      "end": [
+        "Curated pieces",
+        "for the winter table"
+      ],
+      "caption": "ვერცხლის ტალღოვანი ფორმა ზამთრის სუფრაზე — მშვიდი საღამოები, რომლებშიც დრო ნელა მიდის. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nWavy silver for the winter table — quiet evenings where time slows down. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
+      "status": "draft"
     }
   ],
   "carousels": [
