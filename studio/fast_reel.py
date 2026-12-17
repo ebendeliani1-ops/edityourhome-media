@@ -12,13 +12,16 @@ spec.json:
     {"src": "library/photos/x.jpg", "box": [x0, y0, x1, y1], "dur": 1.1,
      "zoom": [1.0, 1.12], "text": ["line"], "cy": 420, "ink": true}   # photo crop (9:16 box)
 cy = text centre height (px of 1920); ink = dark text without shadow for light backgrounds.
+fx: list of effects per segment: "flash" (white flash in), "whip" (zoom-blur out),
+"shake" (punch shake), "sparkle" (golden glints), "leak" (warm light leak).
+Text appears word by word (word_step s). end.sparkle: glints on the end card. halo: ivory glow behind ink text.
   ],
   "end": {"line1": "Curated pieces", "line2": "for festive tables", "dur": 2.2}
 }
 box is the source-pixel crop (should be ~9:16); zoom = [start, end] scale,
 with a quick ease-out punch over the first 0.25 s.
 """
-import json, os, subprocess, sys, tempfile
+import json, math, os, random, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -54,19 +57,39 @@ def draw_line(d, text, cy, size, fill):
         x += d.textlength(t, font=f)
 
 
-def text_layer(lines, color, shadow, size=84, cy=1120):
+def draw_words(d, text, cy, size, fill, upto=None):
+    """Draw a line centred; only the first `upto` words (layout fixed to the full line)."""
+    fg, fl = ImageFont.truetype(GEO, size), ImageFont.truetype(LAT, int(size * 1.25))
+    words = text.split(' ')
+    fonts = [fg if any(is_geo(c) for c in w) else fl for w in words]
+    sp = d.textlength(' ', font=fl)
+    total = sum(d.textlength(w, font=f) for w, f in zip(words, fonts)) + sp * (len(words) - 1)
+    x = (W - total) / 2
+    for k, (w, f) in enumerate(zip(words, fonts)):
+        if upto is None or k < upto:
+            d.text((x, cy), w, font=f, fill=fill, anchor='ls')
+        x += d.textlength(w, font=f) + sp
+
+
+def text_layer(lines, color, shadow, size=84, cy=1120, upto=None, shcol=(30, 22, 14, 210)):
     img = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     lh = int(size * 1.35)
     y0 = cy - lh * (len(lines) - 1) / 2
+
+    def per_line(fn):
+        left = upto
+        for i, ln in enumerate(lines):
+            n = len(ln.split(' '))
+            fn(i, ln, None if left is None else max(0, min(n, left)))
+            if left is not None:
+                left -= n
     if shadow:
         sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
         ds = ImageDraw.Draw(sh)
-        for i, ln in enumerate(lines):
-            draw_line(ds, ln, y0 + i * lh + 4, size, (30, 22, 14, 200))
+        per_line(lambda i, ln, u: draw_words(ds, ln, y0 + i * lh + 4, size, shcol, u))
         img = Image.alpha_composite(img, sh.filter(ImageFilter.GaussianBlur(10)))
     d = ImageDraw.Draw(img)
-    for i, ln in enumerate(lines):
-        draw_line(d, ln, y0 + i * lh, size, color)
+    per_line(lambda i, ln, u: draw_words(d, ln, y0 + i * lh, size, color, u))
     return img
 
 
@@ -74,40 +97,123 @@ def ease(t):
     return 1 - (1 - t) ** 3
 
 
+# ---------- effects ----------
+RNG = random.Random(17)
+
+
+def sparkle_field(n=38):
+    return [dict(x=RNG.uniform(0, W), y=RNG.uniform(0, H), r=RNG.uniform(3, 9),
+                 vy=RNG.uniform(-70, -25), vx=RNG.uniform(-12, 12), ph=RNG.uniform(0, 6.28),
+                 f=RNG.uniform(2.5, 5.5)) for _ in range(n)]
+
+
+def sparkles(fr, field, t, strength=1.0):
+    lay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    for s in field:
+        a = (0.5 + 0.5 * math.sin(s['ph'] + t * s['f'])) ** 2 * strength
+        if a < 0.05:
+            continue
+        x = (s['x'] + s['vx'] * t) % W
+        y = (s['y'] + s['vy'] * t) % H
+        r = s['r']
+        col = (255, 226, 160, int(200 * a))
+        d.ellipse((x - r, y - r, x + r, y + r), fill=col)
+        L = r * 3.2  # four-point star glint
+        d.line((x - L, y, x + L, y), fill=(255, 240, 205, int(170 * a)), width=2)
+        d.line((x, y - L, x, y + L), fill=(255, 240, 205, int(170 * a)), width=2)
+    glow = lay.filter(ImageFilter.GaussianBlur(6))
+    out = fr.convert('RGBA')
+    out.alpha_composite(glow)
+    out.alpha_composite(lay)
+    return out.convert('RGB')
+
+
+def zoom_blur(fr, amount):
+    """Radial zoom blur: average of progressively enlarged copies."""
+    acc = fr
+    steps = 5
+    for k in range(1, steps + 1):
+        s = 1 + amount * k / steps
+        bw, bh = W / s, H / s
+        z = fr.resize((W, H), Image.BILINEAR, box=((W - bw) / 2, (H - bh) / 2, (W + bw) / 2, (H + bh) / 2))
+        acc = Image.blend(acc, z, 1 / (k + 1))
+    return acc
+
+
+def light_leak(fr, a):
+    lay = Image.new('RGB', (W, H), (255, 214, 150))
+    m = Image.radial_gradient('L').resize((W * 2, H * 2)).crop((W // 2, 0, W // 2 + W, H))
+    m = m.point(lambda v: int((255 - v) * a))
+    return Image.composite(lay, fr, m)
+
+
 def frames_for(seg, tmp):
     n = int(round(seg['dur'] * FPS))
+    ink = seg.get('ink', False) or seg.get('card', False)
     if seg.get('card'):
         base = Image.new('RGB', (W, H), mr.IVORY)
-        layer = text_layer(seg['text'], mr.INK, False, size=seg.get('size', 80), cy=900)
         src = None
+        cy = 900
     else:
         src = Image.open(os.path.join(ROOT, seg['src'])).convert('RGB')
-        ink = seg.get('ink', False)
-        layer = (text_layer(seg['text'], mr.INK if ink else mr.TEXT, not ink, size=seg.get('size', 88),
-                            cy=seg.get('cy', 1120)) if seg.get('text') else None)
+        cy = seg.get('cy', 1120)
+    lines = seg.get('text') or []
+    nwords = sum(len(l.split(' ')) for l in lines)
+    wstep = seg.get('word_step', 0.09)
+    layers = {}
+    def layer_for(k):
+        if k not in layers:
+            halo = seg.get('halo', False)
+            layers[k] = text_layer(lines, mr.INK if ink else mr.TEXT, (not ink) or halo, size=seg.get('size', 88), cy=cy,
+                                   upto=k, shcol=(248, 243, 234, 255) if halo else (30, 22, 14, 210))
+        return layers[k]
+    fx = seg.get('fx', [])
+    field = sparkle_field() if 'sparkle' in fx else None
     z0, z1 = seg.get('zoom', [1.0, 1.1])
+    shake = 'shake' in fx
     for i in range(n):
         t = i / FPS
         if src is not None:
             x0, y0, x1, y1 = seg['box']
             p = ease(min(t / 0.25, 1))
             z = z0 + (z1 - z0) * (0.6 * p + 0.4 * t / seg['dur'])
-            cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+            cx, ccy = (x0 + x1) / 2, (y0 + y1) / 2
             bw, bh = (x1 - x0) / z, (y1 - y0) / z
-            fr = src.resize((W, H), Image.LANCZOS, box=(cx - bw / 2, cy - bh / 2, cx + bw / 2, cy + bh / 2))
+            if shake and t < 0.35:
+                k = (1 - t / 0.35) * bw * 0.012
+                cx += math.sin(t * 90) * k
+                ccy += math.cos(t * 70) * k
+            cx = min(max(cx, bw / 2), src.width - bw / 2)
+            ccy = min(max(ccy, bh / 2), src.height - bh / 2)
+            fr = src.resize((W, H), Image.LANCZOS, box=(cx - bw / 2, ccy - bh / 2, cx + bw / 2, ccy + bh / 2))
         else:
             fr = base.copy()
-        if layer is not None:
-            k = ease(min(max((t - 0.05) / 0.18, 0), 1))
-            s = 0.86 + 0.14 * k
-            lw, lh = int(W * s), int(H * s)
-            L = layer.resize((lw, lh), Image.BILINEAR) if s < 1 else layer
-            if k < 1:
-                a = L.getchannel('A').point(lambda v: int(v * k))
-                L.putalpha(a)
-            fr = fr.convert('RGBA')
-            fr.alpha_composite(L, ((W - lw) // 2, (H - lh) // 2))
-            fr = fr.convert('RGB')
+        if field is not None:
+            fr = sparkles(fr, field, t, min(1, t / 0.3))
+        if lines:
+            tt = t - 0.08
+            k = 0 if tt < 0 else min(nwords, 1 + int(tt / wstep))
+            if k > 0:
+                L = layer_for(k)
+                # whole-block pop on first appearance
+                pk = ease(min(tt / 0.18, 1))
+                s = 0.9 + 0.1 * pk
+                if s < 1:
+                    L = L.resize((int(W * s), int(H * s)), Image.BILINEAR)
+                fr = fr.convert('RGBA')
+                fr.alpha_composite(L, ((W - L.width) // 2, (H - L.height) // 2))
+                fr = fr.convert('RGB')
+        # transition in: white flash + warm light leak
+        if 'flash' in fx and i < 5:
+            fr = Image.blend(fr, Image.new('RGB', (W, H), (255, 250, 240)), 0.7 * (1 - i / 5))
+        if 'leak' in fx:
+            a = 0.35 * max(0, 1 - abs(t - seg['dur'] * 0.35) / (seg['dur'] * 0.35))
+            if a > 0.02:
+                fr = light_leak(fr, a)
+        # transition out: zoom blur on the last 4 frames
+        if 'whip' in fx and i >= n - 4:
+            fr = zoom_blur(fr, 0.06 * (i - (n - 5)))
         yield fr
 
 
@@ -121,19 +227,23 @@ def build(spec_path):
     mr.end_png(e.get('line1', 'Curated pieces'), e.get('line2', 'for a cozy home'), ep)
     endimg = Image.open(ep).convert('RGB')
     edur = e.get('dur', 2.2)
+    total = sum(s['dur'] for s in spec['segments']) + edur
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24',
                           '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                          '-vf', mr.GRADE + f",fade=out:st={sum(s['dur'] for s in spec['segments']) + edur - 0.5:.2f}:d=0.5",
+                          '-vf', mr.GRADE + f",fade=out:st={total - 0.5:.2f}:d=0.5",
                           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p',
                           '-movflags', '+faststart', final], stdin=subprocess.PIPE)
     for seg in spec['segments']:
         for fr in frames_for(seg, tmp):
             p.stdin.write(fr.tobytes())
-    # end card: soft 0.3 s fade from last frame
     last = fr
+    field = sparkle_field(26) if e.get('sparkle') else None
     for i in range(int(edur * FPS)):
         a = min(i / (0.3 * FPS), 1)
-        p.stdin.write(Image.blend(last, endimg, a).tobytes())
+        f = Image.blend(last, endimg, a)
+        if field is not None:
+            f = sparkles(f, field, i / FPS, 0.6 * a)
+        p.stdin.write(f.tobytes())
     p.stdin.close(); p.wait()
     cov = spec.get('cover_t', 2.0)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(cov), '-i', final, '-frames:v', '1',

@@ -361,7 +361,7 @@
     {
       "date": "2026-12-17",
       "name": "reel-more-spice",
-      "theme": "spices (spice carousel, supplier photos) — TikTok-style fast cuts, made at Eka's request",
+      "theme": "spices (spice carousel, supplier photos) — TikTok-style fast cuts + effects, English text (v2 at Eka request), made at Eka's request",
       "clips": [
         {
           "src": "card"
@@ -383,18 +383,26 @@
         }
       ],
       "texts": [
-        "რა გჭირდება საახალწლო კერძებისთვის?",
-        "სპაისები.",
-        "სპაისები…",
-        "და კიდევ სპაისები",
-        "მეტი სპაისი — მეტი გემო"
+        "What does your New Year table need?",
+        "Spices.",
+        "Spices…",
+        "And more spices.",
+        "More spice, more flavour."
       ],
       "end": [
         "Curated pieces",
         "for festive tables"
       ],
       "caption": "საახალწლო სუფრის საიდუმლო მარტივია — მეტი სპაისი, მეტი გემო. ✨ ყველა სანელებელი ერთ ადგილას, ხელის ერთი მოძრაობით. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nThe secret of the New Year table is simple: more spice, more flavour. ✨ Every spice in one place, one spin away. 🤍\nMessage us to order 📧\n\n#edityourhome #kitchendecor #newyeartable #cozyhome #tbilisi",
-      "status": "draft"
+      "status": "draft",
+      "effects": [
+        "white flash cuts",
+        "zoom-blur transitions",
+        "punch shake",
+        "golden sparkles",
+        "warm light leak",
+        "word-by-word text"
+      ]
     }
   ],
   "carousels": [

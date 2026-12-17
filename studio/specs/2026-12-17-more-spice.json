@@ -6,11 +6,16 @@
    "card": true,
    "dur": 1.7,
    "text": [
-    "რა გჭირდება",
-    "საახალწლო",
-    "კერძებისთვის?"
+    "What does your",
+    "New Year table",
+    "need?"
    ],
-   "size": 72
+   "size": 78,
+   "fx": [
+    "sparkle",
+    "whip"
+   ],
+   "word_step": 0.12
   },
   {
    "src": "library/photos/spices/spices-3-marble.jpg",
@@ -26,10 +31,16 @@
     1.14
    ],
    "text": [
-    "სპაისები."
+    "Spices."
    ],
    "cy": 400,
-   "ink": true
+   "ink": true,
+   "size": 100,
+   "fx": [
+    "flash",
+    "shake",
+    "whip"
+   ]
   },
   {
    "src": "library/photos/spices/spices-2-shelf.jpg",
@@ -45,10 +56,16 @@
     1.14
    ],
    "text": [
-    "სპაისები…"
+    "Spices…"
    ],
    "cy": 470,
-   "ink": true
+   "ink": true,
+   "size": 100,
+   "fx": [
+    "flash",
+    "shake",
+    "whip"
+   ]
   },
   {
    "src": "library/photos/spices/spices-4-dark.jpg",
@@ -64,10 +81,16 @@
     1.12
    ],
    "text": [
-    "და კიდევ",
-    "სპაისები"
+    "And more",
+    "spices."
    ],
-   "cy": 1650
+   "cy": 1650,
+   "size": 100,
+   "fx": [
+    "flash",
+    "shake",
+    "whip"
+   ]
   },
   {
    "src": "library/photos/spices/spices-5-studio.jpg",
@@ -77,10 +100,15 @@
     1400,
     1800
    ],
-   "dur": 1.0,
+   "dur": 0.9,
    "zoom": [
     1.05,
     1.2
+   ],
+   "fx": [
+    "flash",
+    "shake",
+    "whip"
    ]
   },
   {
@@ -91,22 +119,29 @@
     880,
     1180
    ],
-   "dur": 2.0,
+   "dur": 2.2,
    "zoom": [
     1.0,
     1.1
    ],
    "text": [
-    "მეტი სპაისი —",
-    "მეტი გემო"
+    "More spice,",
+    "more flavour."
    ],
-   "cy": 420,
-   "ink": true
+   "cy": 330,
+   "ink": false,
+   "size": 92,
+   "fx": [
+    "flash",
+    "sparkle",
+    "leak"
+   ]
   }
  ],
  "end": {
   "line1": "Curated pieces",
   "line2": "for festive tables",
-  "dur": 2.2
+  "dur": 2.2,
+  "sparkle": true
  }
 }
