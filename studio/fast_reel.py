@@ -15,6 +15,8 @@ cy = text centre height (px of 1920); ink = dark text without shadow for light b
 fx: list of effects per segment: "flash" (white flash in), "whip" (zoom-blur out),
 "shake" (punch shake), "sparkle" (golden glints), "leak" (warm light leak).
 Text appears word by word (word_step s). end.sparkle: glints on the end card. halo: ivory glow behind ink text.
+sparklers: [[x, y, scale], ...] burning sparkler bursts drawn behind the text; sticks: true adds
+sparkler sticks running to the bottom edge; card "bg": "taupe" = warm beige sparkler backdrop.
   ],
   "end": {"line1": "Curated pieces", "line2": "for festive tables", "dur": 2.2}
 }
@@ -22,7 +24,7 @@ box is the source-pixel crop (should be ~9:16); zoom = [start, end] scale,
 with a quick ease-out punch over the first 0.25 s.
 """
 import json, math, os, random, subprocess, sys, tempfile
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import make_reel as mr  # reuse end card + colours
@@ -129,6 +131,91 @@ def sparkles(fr, field, t, strength=1.0):
     return out.convert('RGB')
 
 
+def taupe_bg():
+    """Warm beige-taupe backdrop with soft darker bokeh, like a sparkler photo."""
+    g = Image.linear_gradient('L').resize((W, H))
+    top, bot = (206, 192, 174), (160, 144, 126)
+    bg = Image.composite(Image.new('RGB', (W, H), bot), Image.new('RGB', (W, H), top), g)
+    sh = Image.new('L', (W, H), 0)
+    d = ImageDraw.Draw(sh)
+    for (x, y, r) in [(80, 500, 260), (200, 900, 200), (60, 1300, 240), (980, 1650, 220)]:
+        d.ellipse((x - r, y - r, x + r, y + r), fill=90)
+    sh = sh.filter(ImageFilter.GaussianBlur(90))
+    return Image.composite(Image.new('RGB', (W, H), (96, 82, 68)), bg, sh)
+
+
+def sparkler_layer(rng, scale):
+    """One frame of a burning sparkler on black (for screen blending): tapered gold streaks
+    that brighten toward the tip, star bursts, white-hot core and bloom."""
+    R = int(330 * scale)
+    S = 2 * R
+    lay = Image.new('RGB', (S, S), (0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    c = R
+    for _ in range(int(90 + 110 * scale)):
+        a = rng.uniform(0, 2 * math.pi)
+        r1 = R * (0.08 + 0.92 * rng.random() ** 1.5)
+        r0 = r1 * rng.uniform(0.05, 0.5)
+        ca, sa = math.cos(a), math.sin(a)
+        w = rng.choice([1, 2, 2, 3])
+        for k, col in enumerate([(70, 38, 10), (150, 92, 34), (235, 170, 90), (255, 236, 190)]):
+            q0 = r0 + (r1 - r0) * k / 4
+            q1 = r0 + (r1 - r0) * (k + 1) / 4
+            d.line([(c + ca * q0, c + sa * q0), (c + ca * q1, c + sa * q1)], fill=col, width=w)
+        if rng.random() < 0.4:  # star burst at the tip
+            p1 = (c + ca * r1, c + sa * r1)
+            L = R * rng.uniform(0.03, 0.1)
+            for _ in range(rng.randint(4, 8)):
+                b = rng.uniform(0, 2 * math.pi)
+                d.line([p1, (p1[0] + math.cos(b) * L, p1[1] + math.sin(b) * L)], fill=(255, 226, 170), width=1)
+            d.ellipse((p1[0] - 2, p1[1] - 2, p1[0] + 2, p1[1] + 2), fill=(255, 250, 235))
+    cr = R * 0.06
+    d.ellipse((c - cr, c - cr, c + cr, c + cr), fill=(255, 255, 248))
+    bloom = lay.filter(ImageFilter.GaussianBlur(max(4, R * 0.035)))
+    wide = lay.filter(ImageFilter.GaussianBlur(max(10, R * 0.12)))
+    out = ImageChops.add(lay, bloom)
+    out = ImageChops.add(out, wide.point(lambda v: min(255, v * 3)))
+    return out
+
+
+_HALO = {}
+
+
+def halo(R):
+    if R not in _HALO:
+        h = Image.new('RGBA', (2 * R, 2 * R), (0, 0, 0, 0))
+        ImageDraw.Draw(h).ellipse((R * 0.55, R * 0.55, R * 1.45, R * 1.45), fill=(255, 200, 120, 120))
+        _HALO[R] = h.filter(ImageFilter.GaussianBlur(R * 0.18))
+    return _HALO[R]
+
+
+def draw_sparklers(fr, specs, rng, t, sticks=False):
+    fade = min(1, t / 0.15)
+    for (x, y, sc) in specs:
+        R = int(330 * sc)
+        if sticks:
+            d = ImageDraw.Draw(fr)
+            for dx in (-0.55, 0.0, 0.5):
+                d.line([(x, y), (x + dx * (H - y) * 0.6, H + 10)], fill=(112, 106, 100), width=max(4, int(9 * sc)))
+        hl = halo(R)
+        k = fade * rng.uniform(0.75, 1.0)
+        a = hl.getchannel('A').point(lambda v: int(v * k))
+        fr.paste(hl.convert('RGB'), (int(x - R), int(y - R)), a)
+        L = sparkler_layer(rng, sc)
+        if fade < 1:
+            L = L.point(lambda v: int(v * fade))
+        x0, y0 = int(x - R), int(y - R)
+        bx0, by0 = max(0, x0), max(0, y0)
+        bx1, by1 = min(W, x0 + 2 * R), min(H, y0 + 2 * R)
+        if bx1 <= bx0 or by1 <= by0:
+            continue
+        reg = fr.crop((bx0, by0, bx1, by1))
+        ls = L.crop((bx0 - x0, by0 - y0, bx1 - x0, by1 - y0))
+        fr.paste(ImageChops.screen(reg, ls), (bx0, by0))
+    return fr
+
+
+
 def zoom_blur(fr, amount):
     """Radial zoom blur: average of progressively enlarged copies."""
     acc = fr
@@ -150,11 +237,11 @@ def light_leak(fr, a):
 
 def frames_for(seg, tmp):
     n = int(round(seg['dur'] * FPS))
-    ink = seg.get('ink', False) or seg.get('card', False)
+    ink = seg.get('ink', False) or (seg.get('card', False) and seg.get('bg') != 'taupe')
     if seg.get('card'):
-        base = Image.new('RGB', (W, H), mr.IVORY)
+        base = taupe_bg() if seg.get('bg') == 'taupe' else Image.new('RGB', (W, H), mr.IVORY)
         src = None
-        cy = 900
+        cy = seg.get('cy', 900)
     else:
         src = Image.open(os.path.join(ROOT, seg['src'])).convert('RGB')
         cy = seg.get('cy', 1120)
@@ -172,6 +259,7 @@ def frames_for(seg, tmp):
     field = sparkle_field() if 'sparkle' in fx else None
     z0, z1 = seg.get('zoom', [1.0, 1.1])
     shake = 'shake' in fx
+    srng = random.Random(hash(str(seg.get('src', 'card'))) & 0xffff)
     for i in range(n):
         t = i / FPS
         if src is not None:
@@ -189,6 +277,8 @@ def frames_for(seg, tmp):
             fr = src.resize((W, H), Image.LANCZOS, box=(cx - bw / 2, ccy - bh / 2, cx + bw / 2, ccy + bh / 2))
         else:
             fr = base.copy()
+        if seg.get('sparklers'):
+            fr = draw_sparklers(fr, seg['sparklers'], srng, t, seg.get('sticks', False))
         if field is not None:
             fr = sparkles(fr, field, t, min(1, t / 0.3))
         if lines:

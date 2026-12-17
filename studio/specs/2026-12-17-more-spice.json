@@ -4,7 +4,7 @@
  "segments": [
   {
    "card": true,
-   "dur": 1.7,
+   "dur": 1.9,
    "text": [
     "What does your",
     "New Year table",
@@ -15,7 +15,17 @@
     "sparkle",
     "whip"
    ],
-   "word_step": 0.12
+   "word_step": 0.12,
+   "bg": "taupe",
+   "cy": 1380,
+   "sparklers": [
+    [
+     560,
+     720,
+     1.25
+    ]
+   ],
+   "sticks": true
   },
   {
    "src": "library/photos/spices/spices-3-marble.jpg",
@@ -40,6 +50,18 @@
     "flash",
     "shake",
     "whip"
+   ],
+   "sparklers": [
+    [
+     150,
+     300,
+     0.5
+    ],
+    [
+     960,
+     560,
+     0.45
+    ]
    ]
   },
   {
@@ -65,6 +87,18 @@
     "flash",
     "shake",
     "whip"
+   ],
+   "sparklers": [
+    [
+     130,
+     600,
+     0.45
+    ],
+    [
+     960,
+     380,
+     0.5
+    ]
    ]
   },
   {
@@ -90,6 +124,18 @@
     "flash",
     "shake",
     "whip"
+   ],
+   "sparklers": [
+    [
+     900,
+     1330,
+     0.6
+    ],
+    [
+     160,
+     1180,
+     0.45
+    ]
    ]
   },
   {
@@ -135,6 +181,18 @@
     "flash",
     "sparkle",
     "leak"
+   ],
+   "sparklers": [
+    [
+     940,
+     660,
+     0.55
+    ],
+    [
+     100,
+     1250,
+     0.4
+    ]
    ]
   }
  ],
