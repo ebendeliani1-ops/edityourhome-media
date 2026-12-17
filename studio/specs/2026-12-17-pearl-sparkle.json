@@ -1,0 +1,12 @@
+{
+  "out": "posts/drafts/2026-12-17-reel-pearl-sparkle/edit-reel-pearl-sparkle.mp4",
+  "clip_dur": 2.9,
+  "clips": [
+    {"src": "library/videos/pearls/pearls-v2.mp4", "start": 3.0, "x": 0.5, "text": ["Pearls and", "little mirrors"]},
+    {"src": "library/videos/disco/disco-v3.mp4", "start": 1.5, "cut_top": 0.28, "x": 0.5},
+    {"src": "library/photos/pearls/pearls-8.jpg", "x": 0.6, "zoom": "in"},
+    {"src": "library/videos/disco/disco-v5.mp4", "start": 6.0, "cut_top": 0.24, "x": 0.5, "text": ["A softer kind", "of sparkle"]},
+    {"src": "library/photos/pearls/pearls-5.jpg", "x": 0.45, "zoom": "out"}
+  ],
+  "end": {"line1": "Curated pieces", "line2": "for winter celebrations"}
+}
