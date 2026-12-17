@@ -16,7 +16,8 @@ fx: list of effects per segment: "flash" (white flash in), "whip" (zoom-blur out
 "shake" (punch shake), "sparkle" (golden glints), "leak" (warm light leak).
 Text appears word by word (word_step s). end.sparkle: glints on the end card. halo: ivory glow behind ink text.
 sparklers: [[x, y, scale], ...] burning sparkler bursts drawn behind the text; sticks: true adds
-sparkler sticks running to the bottom edge; card "bg": "taupe" = warm beige sparkler backdrop.
+sparkler sticks running to the bottom edge; card "bg": "taupe" = warm beige backdrop.
+Top-level "snow": true = soft falling snow over every shot (continuous across cuts), under the text.
   ],
   "end": {"line1": "Curated pieces", "line2": "for festive tables", "dur": 2.2}
 }
@@ -216,6 +217,38 @@ def draw_sparklers(fr, specs, rng, t, sticks=False):
 
 
 
+def snow_field(n=150, seed=7):
+    r = random.Random(seed)
+    out = []
+    for _ in range(n):
+        d = r.random() ** 1.8          # depth: most flakes far/small, few near/big
+        rad = 2 + d * 10
+        out.append(dict(x=r.uniform(0, W), y=r.uniform(-H, H), r=rad, vy=45 + rad * 16,
+                        amp=r.uniform(8, 34), f=r.uniform(0.4, 1.1), ph=r.uniform(0, 6.28),
+                        a=r.uniform(0.7, 1.0), near=rad > 8))
+    return out
+
+
+def snow(fr, field, t, strength=1.0):
+    """Soft falling snow; a faint warm shadow ring keeps flakes visible on light walls."""
+    far = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    near = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    shad = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    df, dn, ds = ImageDraw.Draw(far), ImageDraw.Draw(near), ImageDraw.Draw(shad)
+    for f in field:
+        y = (f['y'] + f['vy'] * t) % (H + 60) - 30
+        x = (f['x'] + math.sin(f['ph'] + t * f['f'] * 2 * math.pi * 0.5) * f['amp']) % W
+        r = f['r']
+        a = int(235 * f['a'] * strength)
+        (dn if f['near'] else df).ellipse((x - r, y - r, x + r, y + r), fill=(255, 255, 255, a))
+        ds.ellipse((x - r * 1.25, y - r * 1.25, x + r * 1.25, y + r * 1.25), fill=(90, 80, 70, int(34 * strength)))
+    out = fr.convert('RGBA')
+    out.alpha_composite(shad.filter(ImageFilter.GaussianBlur(5)))
+    out.alpha_composite(far.filter(ImageFilter.GaussianBlur(0.8)))
+    out.alpha_composite(near.filter(ImageFilter.GaussianBlur(3.5)))
+    return out.convert('RGB')
+
+
 def zoom_blur(fr, amount):
     """Radial zoom blur: average of progressively enlarged copies."""
     acc = fr
@@ -235,7 +268,7 @@ def light_leak(fr, a):
     return Image.composite(lay, fr, m)
 
 
-def frames_for(seg, tmp):
+def frames_for(seg, tmp, t0=0.0, snowf=None):
     n = int(round(seg['dur'] * FPS))
     ink = seg.get('ink', False) or (seg.get('card', False) and seg.get('bg') != 'taupe')
     if seg.get('card'):
@@ -279,6 +312,8 @@ def frames_for(seg, tmp):
             fr = base.copy()
         if seg.get('sparklers'):
             fr = draw_sparklers(fr, seg['sparklers'], srng, t, seg.get('sticks', False))
+        if snowf is not None:
+            fr = snow(fr, snowf, t0 + t)
         if field is not None:
             fr = sparkles(fr, field, t, min(1, t / 0.3))
         if lines:
@@ -323,9 +358,12 @@ def build(spec_path):
                           '-vf', mr.GRADE + f",fade=out:st={total - 0.5:.2f}:d=0.5",
                           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p',
                           '-movflags', '+faststart', final], stdin=subprocess.PIPE)
+    snowf = snow_field() if spec.get('snow') else None
+    t0 = 0.0
     for seg in spec['segments']:
-        for fr in frames_for(seg, tmp):
+        for fr in frames_for(seg, tmp, t0, snowf):
             p.stdin.write(fr.tobytes())
+        t0 += round(seg['dur'] * FPS) / FPS
     last = fr
     field = sparkle_field(26) if e.get('sparkle') else None
     for i in range(int(edur * FPS)):
@@ -333,6 +371,8 @@ def build(spec_path):
         f = Image.blend(last, endimg, a)
         if field is not None:
             f = sparkles(f, field, i / FPS, 0.6 * a)
+        if snowf is not None:
+            f = snow(f, snowf, t0 + i / FPS, 1 - 0.5 * a)
         p.stdin.write(f.tobytes())
     p.stdin.close(); p.wait()
     cov = spec.get('cover_t', 2.0)
