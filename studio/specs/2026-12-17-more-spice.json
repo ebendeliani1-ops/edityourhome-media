@@ -1,0 +1,112 @@
+{
+ "out": "posts/drafts/2026-12-17-reel-more-spice/edit-reel-more-spice.mp4",
+ "cover_t": 2.0,
+ "segments": [
+  {
+   "card": true,
+   "dur": 1.7,
+   "text": [
+    "რა გჭირდება",
+    "საახალწლო",
+    "კერძებისთვის?"
+   ],
+   "size": 72
+  },
+  {
+   "src": "library/photos/spices/spices-3-marble.jpg",
+   "box": [
+    111,
+    0,
+    659,
+    975
+   ],
+   "dur": 1.1,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "text": [
+    "სპაისები."
+   ],
+   "cy": 400,
+   "ink": true
+  },
+  {
+   "src": "library/photos/spices/spices-2-shelf.jpg",
+   "box": [
+    364,
+    300,
+    870,
+    1200
+   ],
+   "dur": 1.1,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "text": [
+    "სპაისები…"
+   ],
+   "cy": 470,
+   "ink": true
+  },
+  {
+   "src": "library/photos/spices/spices-4-dark.jpg",
+   "box": [
+    347,
+    280,
+    853,
+    1180
+   ],
+   "dur": 1.5,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "text": [
+    "და კიდევ",
+    "სპაისები"
+   ],
+   "cy": 1650
+  },
+  {
+   "src": "library/photos/spices/spices-5-studio.jpg",
+   "box": [
+    640,
+    450,
+    1400,
+    1800
+   ],
+   "dur": 1.0,
+   "zoom": [
+    1.05,
+    1.2
+   ]
+  },
+  {
+   "src": "library/photos/spices/spices-1-chilli.jpg",
+   "box": [
+    318,
+    180,
+    880,
+    1180
+   ],
+   "dur": 2.0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "text": [
+    "მეტი სპაისი —",
+    "მეტი გემო"
+   ],
+   "cy": 420,
+   "ink": true
+  }
+ ],
+ "end": {
+  "line1": "Curated pieces",
+  "line2": "for festive tables",
+  "dur": 2.2
+ }
+}
