@@ -403,6 +403,41 @@
         "word-by-word text",
         "falling snow over all shots (v4; Eka did not like the sparklers, removed)"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "name": "reel-fresh-table",
+      "theme": "lemons",
+      "clips": [
+        {
+          "src": "lemons-v3",
+          "start": 4.0
+        },
+        {
+          "src": "lemons-2.jpg"
+        },
+        {
+          "src": "lemons-v1",
+          "start": 0.6
+        },
+        {
+          "src": "lemons-v4",
+          "start": 5.2
+        },
+        {
+          "src": "lemons-3.jpg"
+        }
+      ],
+      "texts": [
+        "Something fresh for the table",
+        "Every day, a little golden"
+      ],
+      "end": [
+        "Curated pieces",
+        "for bright mornings"
+      ],
+      "caption": "ორი ლიმონი ვერცხლის ტალღოვან ფორმაზე — ცოტა სიახლე და ოქროსფერი ნათება ყოველდღიურ სუფრაზე. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nTwo lemons on waves of silver — a little freshness and golden glow for the everyday table. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #tablesetting #cozyhome #tbilisi",
+      "status": "draft"
     }
   ],
   "carousels": [
