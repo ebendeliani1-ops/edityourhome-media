@@ -1,0 +1,12 @@
+{
+  "out": "posts/drafts/2026-12-19-reel-mirror-light/edit-reel-mirror-light.mp4",
+  "clip_dur": 2.9,
+  "clips": [
+    {"src": "library/videos/disco/disco-v3.mp4", "start": 4.2, "cut_top": 0.28, "x": 0.5, "text": ["Small mirrors,", "long evenings"]},
+    {"src": "library/videos/disco/disco-v1.mp4", "start": 2.0, "x": 0.5},
+    {"src": "library/videos/disco/disco-v4.mp4", "start": 4.6, "cut_top": 0.33, "x": 0.5},
+    {"src": "library/videos/disco/disco-v6.mp4", "start": 1.8, "x": 0.5, "text": ["Let the light", "do the rest"]},
+    {"src": "library/photos/bag/bag-19.jpg", "x": 0.5, "zoom": "in"}
+  ],
+  "end": {"line1": "Curated pieces", "line2": "for New Year nights"}
+}
