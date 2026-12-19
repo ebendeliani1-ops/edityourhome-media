@@ -6,7 +6,7 @@
     {"src": "library/videos/disco/disco-v1.mp4", "start": 2.0, "x": 0.5},
     {"src": "library/videos/disco/disco-v4.mp4", "start": 4.6, "cut_top": 0.33, "x": 0.5},
     {"src": "library/videos/disco/disco-v6.mp4", "start": 1.8, "x": 0.5, "text": ["Let the light", "do the rest"]},
-    {"src": "library/photos/bag/bag-19.jpg", "x": 0.5, "zoom": "in"}
+    {"src": "library/photos/bag/bag-21.jpg", "x": 0.46, "zoom": "out"}
   ],
   "end": {"line1": "Curated pieces", "line2": "for New Year nights"}
 }
