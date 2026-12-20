@@ -1,0 +1,12 @@
+{
+  "out": "posts/drafts/2026-12-20-reel-silver-frost/edit-reel-silver-frost.mp4",
+  "clip_dur": 3.0,
+  "clips": [
+    {"src": "library/videos/berries/berries-v3.mp4", "start": 1.0, "cut_top": 0, "x": 0.5, "text": ["Frost outside,", "silver within"]},
+    {"src": "library/photos/pearls/pearls-9.jpg", "x": 0.5, "zoom": "in"},
+    {"src": "library/videos/pearls/pearls-v1.mp4", "start": 9.0, "cut_top": 0, "x": 0.5},
+    {"src": "library/photos/berries/berries-7.jpg", "x": 0.6, "cut_top": 0.14, "zoom": "out", "text": ["Gentle light", "for the longest nights"]},
+    {"src": "library/photos/bag/bag-20.jpg", "x": 0.36, "zoom": "in"}
+  ],
+  "end": {"line1": "Curated pieces", "line2": "for winter evenings"}
+}
