@@ -1,529 +1,564 @@
 {
- "reels": [
-  {
-   "date": "2026-12-10",
-   "name": "reel-cozy",
-   "theme": "mixed (AI interiors + product shots)",
-   "texts": [
-    "Slow evenings. Soft light.",
-    "Light that lingers",
-    "Shapes that feel like art",
-    "Quiet corners",
-    "Silver in soft waves",
-    "Moments worth keeping",
-    "A home that feels like you"
-   ],
-   "status": "draft"
-  },
-  {
-   "date": "2026-12-11",
-   "name": "reel-ruffle-real",
-   "theme": "disco",
-   "clips": [
-    "disco-v1",
-    "disco-v3",
-    "disco-v6",
-    "disco-v4",
-    "disco-v5"
-   ],
-   "texts": [
-    "Silver, softly glowing.",
-    "Made to be noticed"
-   ],
-   "status": "draft"
-  },
-  {
-   "date": "2026-12-11",
-   "name": "reel-berries",
-   "theme": "berries",
-   "clips": [
-    "berries-v3",
-    "berries-5.jpg",
-    "berries-v4",
-    "berries-v1",
-    "berries-7.jpg"
-   ],
-   "texts": [
-    "Winter, softly frosted.",
-    "Made for slow winter evenings"
-   ],
-   "status": "unpublished 2026-12-11 16:07 at Eka request (FB deleted by Claude, IG to be deleted by Eka); Eka will post herself with music",
-   "caption": "ვერცხლის ნათება ზამთრის სუფრაზე. მყუდრო საღამოების განწყობა 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n\n—\n\nSilver glow for the winter table. Made for slow, cozy evenings 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi"
-  },
-  {
-   "date": "2026-12-11",
-   "name": "reel-pearls",
-   "theme": "pearls",
-   "clips": [
+  "reels": [
     {
-     "src": "pearls-v1",
-     "start": 2.0
+      "date": "2026-12-10",
+      "name": "reel-cozy",
+      "theme": "mixed (AI interiors + product shots)",
+      "texts": [
+        "Slow evenings. Soft light.",
+        "Light that lingers",
+        "Shapes that feel like art",
+        "Quiet corners",
+        "Silver in soft waves",
+        "Moments worth keeping",
+        "A home that feels like you"
+      ],
+      "status": "draft"
     },
     {
-     "src": "pearls-9.jpg"
+      "date": "2026-12-11",
+      "name": "reel-ruffle-real",
+      "theme": "disco",
+      "clips": [
+        "disco-v1",
+        "disco-v3",
+        "disco-v6",
+        "disco-v4",
+        "disco-v5"
+      ],
+      "texts": [
+        "Silver, softly glowing.",
+        "Made to be noticed"
+      ],
+      "status": "draft"
     },
     {
-     "src": "pearls-v2",
-     "start": 6.0
+      "date": "2026-12-11",
+      "name": "reel-berries",
+      "theme": "berries",
+      "clips": [
+        "berries-v3",
+        "berries-5.jpg",
+        "berries-v4",
+        "berries-v1",
+        "berries-7.jpg"
+      ],
+      "texts": [
+        "Winter, softly frosted.",
+        "Made for slow winter evenings"
+      ],
+      "status": "unpublished 2026-12-11 16:07 at Eka request (FB deleted by Claude, IG to be deleted by Eka); Eka will post herself with music",
+      "caption": "ვერცხლის ნათება ზამთრის სუფრაზე. მყუდრო საღამოების განწყობა 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n\n—\n\nSilver glow for the winter table. Made for slow, cozy evenings 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi"
     },
     {
-     "src": "pearls-2.jpg"
+      "date": "2026-12-11",
+      "name": "reel-pearls",
+      "theme": "pearls",
+      "clips": [
+        {
+          "src": "pearls-v1",
+          "start": 2.0
+        },
+        {
+          "src": "pearls-9.jpg"
+        },
+        {
+          "src": "pearls-v2",
+          "start": 6.0
+        },
+        {
+          "src": "pearls-2.jpg"
+        },
+        {
+          "src": "bag-20.jpg"
+        }
+      ],
+      "texts": [
+        "Softly, in pearl.",
+        "A quiet kind of luxury"
+      ],
+      "end": [
+        "Curated pieces",
+        "for a cozy home"
+      ],
+      "caption": "მარგალიტის რბილი ნათება და ვერცხლის ტალღოვანი ფორმები — მშვიდი ფუფუნება, რომელიც სახლს სითბოს მატებს. ✨\nშეკვეთისთვის მოგვწერეთ 📧\n—\nThe soft glow of pearls and gently ruffled silver — a quiet kind of luxury that makes a home feel warm. ✨\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
+      "status": "draft"
     },
     {
-     "src": "bag-20.jpg"
+      "date": "2026-12-12",
+      "name": "reel-lemons",
+      "theme": "lemons",
+      "clips": [
+        {
+          "src": "lemons-v2",
+          "start": 0.8
+        },
+        {
+          "src": "lemons-3.jpg"
+        },
+        {
+          "src": "lemons-v4",
+          "start": 2.5
+        },
+        {
+          "src": "lemons-2.jpg"
+        },
+        {
+          "src": "lemons-v3",
+          "start": 1.5
+        }
+      ],
+      "texts": [
+        "A little brightness",
+        "Simple tables, softly shining"
+      ],
+      "end": [
+        "Curated pieces",
+        "for everyday tables"
+      ],
+      "caption": "ვერცხლის ტალღოვანი ფორმა და დილის სინათლე — მარტივი სუფრა, რომელიც ყოველდღე ნათდება. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nWavy silver and soft morning light — a simple table that brightens every day. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
+      "status": "draft"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "reel-winter-whites",
+      "theme": "winter whites (pearls + berries)",
+      "clips": [
+        {
+          "src": "pearls-v1",
+          "start": 9.0
+        },
+        {
+          "src": "berries-v2",
+          "start": 1.0
+        },
+        {
+          "src": "pearls-10.jpg"
+        },
+        {
+          "src": "berries-3.jpg"
+        },
+        {
+          "src": "bag-v2",
+          "start": 3.0
+        }
+      ],
+      "texts": [
+        "Pearl, frost and silver",
+        "The quiet glow of winter"
+      ],
+      "end": [
+        "Curated pieces",
+        "for winter evenings"
+      ],
+      "caption": "მარგალიტისფერი სითეთრე და ვერცხლის ტალღოვანი ფორმა — ზამთრის საღამოების მშვიდი ნათება სახლში. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nPearly whites and wavy silver — the quiet glow of winter evenings at home. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
+      "status": "draft"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "reel-disco-gold",
+      "theme": "disco",
+      "clips": [
+        {
+          "src": "disco-v6",
+          "start": 0.6
+        },
+        {
+          "src": "disco-v5",
+          "start": 3.2
+        },
+        {
+          "src": "disco-v1",
+          "start": 5.5
+        },
+        {
+          "src": "disco-v4",
+          "start": 2.0
+        },
+        {
+          "src": "bag-19.jpg"
+        }
+      ],
+      "texts": [
+        "Little mirrors, golden light",
+        "Ready for the New Year"
+      ],
+      "end": [
+        "Curated pieces",
+        "for festive evenings"
+      ],
+      "caption": "სარკისებრი ვერცხლი და ოქროსფერი ანარეკლები — საახალწლო საღამოების მშვიდი ბრწყინვალება სახლში. ✨\nშეკვეთისთვის მოგვწერეთ 📧\n—\nMirror-bright silver and golden reflections — a quiet sparkle for New Year evenings at home. ✨\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
+      "status": "draft"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "reel-pearl-evening",
+      "theme": "pearls",
+      "clips": [
+        {
+          "src": "pearls-v2",
+          "start": 11.0
+        },
+        {
+          "src": "pearls-7.jpg"
+        },
+        {
+          "src": "pearls-v1",
+          "start": 14.5
+        },
+        {
+          "src": "pearls-1.jpg"
+        },
+        {
+          "src": "bag-17.jpg"
+        }
+      ],
+      "texts": [
+        "Pearl light, slowly poured",
+        "Silver that holds the glow"
+      ],
+      "end": [
+        "Curated pieces",
+        "for quiet evenings"
+      ],
+      "caption": "მარგალიტის რბილი შუქი და ვერცხლის ტალღოვანი ფორმა — მშვიდი საღამოები, როცა სახლი თავისით ნათდება. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nSoft pearl light and wavy silver — quiet evenings when the home glows on its own. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
+      "status": "draft"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "reel-silver-frames",
+      "theme": "frames",
+      "clips": [
+        {
+          "src": "frames-1.jpg"
+        },
+        {
+          "src": "frames-2.jpg"
+        },
+        {
+          "src": "frames-4.jpg"
+        },
+        {
+          "src": "frames-3.jpg"
+        }
+      ],
+      "texts": [
+        "Little stories, softly framed",
+        "Silver around your memories"
+      ],
+      "end": [
+        "Curated pieces",
+        "for treasured moments"
+      ],
+      "caption": "მოვერცხლილი ჩარჩოები იმ წამებისთვის, რომლებიც გულთან ახლოს გინდა — მშვიდი ნათება თაროზე, მაგიდაზე ან საჩუქრად საყვარელი ადამიანისთვის. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nSilver-plated frames for the moments you hold close — a quiet glow on a shelf, a desk, or as a gift for someone dear. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
+      "status": "dropped 2026-12-15: Eka wants a carousel instead"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "reel-silver-shelf",
+      "theme": "shelf",
+      "clips": [
+        {
+          "src": "shelf-v1",
+          "start": 0.4
+        },
+        {
+          "src": "shelf-3.jpg"
+        },
+        {
+          "src": "shelf-v2",
+          "start": 1.0
+        },
+        {
+          "src": "shelf-4.jpg"
+        },
+        {
+          "src": "shelf-5.jpg"
+        }
+      ],
+      "texts": [
+        "Warm light, quiet shelves",
+        "Silver, shaped like petals"
+      ],
+      "end": [
+        "Curated pieces",
+        "for a cozy home"
+      ],
+      "caption": "ფურცლებივით გაშლილი ვერცხლი, სანთლის თბილი შუქი და მშვიდი თაროები — პატარა დეტალები, რომლებიც სახლს სითბოს მატებს. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nSilver that opens like petals, warm candlelight and quiet shelves — small details that make a home feel warm. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
+      "status": "draft",
+      "pace": "slowed at Eka request: 3.7 s clips, 0.8 s crossfades, both videos at 0.45x slow motion, 17.3 s"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "reel-winter-table",
+      "theme": "berries",
+      "clips": [
+        {
+          "src": "berries-v2",
+          "start": 4.2
+        },
+        {
+          "src": "berries-1.jpg"
+        },
+        {
+          "src": "berries-v1",
+          "start": 6.5
+        },
+        {
+          "src": "berries-v4",
+          "start": 5.5
+        },
+        {
+          "src": "bag-11.jpg"
+        }
+      ],
+      "texts": [
+        "Silver, dressed for winter",
+        "Evenings worth lingering over"
+      ],
+      "end": [
+        "Curated pieces",
+        "for the winter table"
+      ],
+      "caption": "ვერცხლის ტალღოვანი ფორმა ზამთრის სუფრაზე — მშვიდი საღამოები, რომლებშიც დრო ნელა მიდის. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nWavy silver for the winter table — quiet evenings where time slows down. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
+      "status": "draft"
+    },
+    {
+      "date": "2026-12-17",
+      "name": "reel-pearl-sparkle",
+      "theme": "winter whites (pearls + disco)",
+      "clips": [
+        {
+          "src": "pearls-v2",
+          "start": 3.0
+        },
+        {
+          "src": "disco-v3",
+          "start": 1.5
+        },
+        {
+          "src": "pearls-8.jpg"
+        },
+        {
+          "src": "disco-v5",
+          "start": 6.0
+        },
+        {
+          "src": "pearls-5.jpg"
+        }
+      ],
+      "texts": [
+        "Pearls and little mirrors",
+        "A softer kind of sparkle"
+      ],
+      "end": [
+        "Curated pieces",
+        "for winter celebrations"
+      ],
+      "caption": "მარგალიტის რბილი ნათება და პატარა სარკეები ვერცხლის ტალღოვან ფორმაში — ზამთრის დღესასწაულების მშვიდი ბრწყინვალება. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nSoft pearl light and little mirrors in waves of silver — a quieter kind of festive sparkle. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
+      "status": "draft"
+    },
+    {
+      "date": "2026-12-17",
+      "name": "reel-more-spice",
+      "theme": "spices (spice carousel, supplier photos) — TikTok-style fast cuts + effects, English text (v2 at Eka request), made at Eka's request",
+      "clips": [
+        {
+          "src": "card"
+        },
+        {
+          "src": "spices-3-marble.jpg"
+        },
+        {
+          "src": "spices-2-shelf.jpg"
+        },
+        {
+          "src": "spices-4-dark.jpg"
+        },
+        {
+          "src": "spices-5-studio.jpg"
+        },
+        {
+          "src": "spices-1-chilli.jpg"
+        }
+      ],
+      "texts": [
+        "What does your New Year table need?",
+        "Spices.",
+        "Spices…",
+        "And more spices.",
+        "More spice, more flavour."
+      ],
+      "end": [
+        "Curated pieces",
+        "for festive tables"
+      ],
+      "caption": "საახალწლო სუფრის საიდუმლო მარტივია — მეტი სპაისი, მეტი გემო. ✨ ყველა სანელებელი ერთ ადგილას, ხელის ერთი მოძრაობით. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nThe secret of the New Year table is simple: more spice, more flavour. ✨ Every spice in one place, one spin away. 🤍\nMessage us to order 📧\n\n#edityourhome #kitchendecor #newyeartable #cozyhome #tbilisi",
+      "status": "draft",
+      "effects": [
+        "white flash cuts",
+        "zoom-blur transitions",
+        "punch shake",
+        "warm light leak",
+        "word-by-word text",
+        "falling snow over all shots (v4; Eka did not like the sparklers, removed)"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "name": "reel-fresh-table",
+      "theme": "lemons",
+      "clips": [
+        {
+          "src": "lemons-v3",
+          "start": 4.0
+        },
+        {
+          "src": "lemons-2.jpg"
+        },
+        {
+          "src": "lemons-v1",
+          "start": 0.6
+        },
+        {
+          "src": "lemons-v4",
+          "start": 5.2
+        },
+        {
+          "src": "lemons-3.jpg"
+        }
+      ],
+      "texts": [
+        "Something fresh for the table",
+        "Every day, a little golden"
+      ],
+      "end": [
+        "Curated pieces",
+        "for bright mornings"
+      ],
+      "caption": "ორი ლიმონი ვერცხლის ტალღოვან ფორმაზე — ცოტა სიახლე და ოქროსფერი ნათება ყოველდღიურ სუფრაზე. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nTwo lemons on waves of silver — a little freshness and golden glow for the everyday table. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #tablesetting #cozyhome #tbilisi",
+      "status": "draft"
+    },
+    {
+      "date": "2026-12-19",
+      "name": "reel-mirror-light",
+      "theme": "disco",
+      "clips": [
+        {
+          "src": "disco-v3",
+          "start": 4.2
+        },
+        {
+          "src": "disco-v1",
+          "start": 2.0
+        },
+        {
+          "src": "disco-v4",
+          "start": 4.6
+        },
+        {
+          "src": "disco-v6",
+          "start": 1.8
+        },
+        {
+          "src": "bag-21.jpg"
+        }
+      ],
+      "texts": [
+        "Small mirrors, long evenings",
+        "Let the light do the rest"
+      ],
+      "end": [
+        "Curated pieces",
+        "for New Year nights"
+      ],
+      "caption": "პატარა სარკისებრი ბურთები ვერცხლის ტალღოვან ფორმაში — თბილი ოქროსფერი ანარეკლები გრძელი საახალწლო საღამოებისთვის. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nLittle mirrors in waves of silver — warm golden reflections for long New Year evenings. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #newyeardecor #cozyhome #tbilisi",
+      "status": "draft",
+      "note": "v2: last clip swapped to bag-21 (ivory bag + black gift box, Eka's photo, at her request); Eka said no to publishing for now"
+    },
+    {
+      "date": "2026-12-20",
+      "name": "reel-silver-frost",
+      "theme": "winter whites (pearls + berries)",
+      "clips": [
+        {
+          "src": "berries-v3",
+          "start": 1.0
+        },
+        {
+          "src": "pearls-9.jpg"
+        },
+        {
+          "src": "pearls-v1",
+          "start": 9.0
+        },
+        {
+          "src": "berries-7.jpg"
+        },
+        {
+          "src": "bag-20.jpg"
+        }
+      ],
+      "texts": [
+        "Frost outside, silver within",
+        "Gentle light for the longest nights"
+      ],
+      "end": [
+        "Curated pieces",
+        "for winter evenings"
+      ],
+      "caption": "ვერცხლის ტალღოვანი ფორმა, მარგალიტისფერი ნათება და ზამთრის სიმშვიდე — ყველაზე გრძელი ღამეებისთვის, თბილ სახლში. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nSilver in soft waves, a pearly glow and the calm of winter — for the longest nights, in a warm home. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #winterdecor #cozyhome #tbilisi",
+      "status": "draft"
+    },
+    {
+      "date": "2026-12-21",
+      "name": "reel-pearl-calm",
+      "theme": "pearls",
+      "clips": [
+        {
+          "src": "pearls-v1",
+          "start": 5.0
+        },
+        {
+          "src": "pearls-10.jpg"
+        },
+        {
+          "src": "pearls-v2",
+          "start": 15.0
+        },
+        {
+          "src": "pearls-5.jpg"
+        },
+        {
+          "src": "bag-19.jpg"
+        }
+      ],
+      "texts": [
+        "A slow pour of pearl",
+        "Silver that feels like calm"
+      ],
+      "end": [
+        "Curated pieces",
+        "for calm evenings"
+      ],
+      "caption": "მარგალიტი ნელა ეშვება ვერცხლის ტალღოვან ფორმაში — მშვიდი, რბილი ნათება ზამთრის საღამოებისთვის. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nPearl, poured slowly into waves of silver — a calm, soft glow for winter evenings. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #quietluxury #tbilisi",
+      "status": "draft",
+      "note": "bag-v1 tried as last clip, swapped to bag-19 (tree lights visible)"
     }
-   ],
-   "texts": [
-    "Softly, in pearl.",
-    "A quiet kind of luxury"
-   ],
-   "end": [
-    "Curated pieces",
-    "for a cozy home"
-   ],
-   "caption": "მარგალიტის რბილი ნათება და ვერცხლის ტალღოვანი ფორმები — მშვიდი ფუფუნება, რომელიც სახლს სითბოს მატებს. ✨\nშეკვეთისთვის მოგვწერეთ 📧\n—\nThe soft glow of pearls and gently ruffled silver — a quiet kind of luxury that makes a home feel warm. ✨\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
-   "status": "draft"
-  },
-  {
-   "date": "2026-12-12",
-   "name": "reel-lemons",
-   "theme": "lemons",
-   "clips": [
+  ],
+  "carousels": [
     {
-     "src": "lemons-v2",
-     "start": 0.8
-    },
-    {
-     "src": "lemons-3.jpg"
-    },
-    {
-     "src": "lemons-v4",
-     "start": 2.5
-    },
-    {
-     "src": "lemons-2.jpg"
-    },
-    {
-     "src": "lemons-v3",
-     "start": 1.5
+      "date": "2026-12-15",
+      "name": "carousel-frame",
+      "product": "Addison Ross silver-plated 5x7 frame (slide 1 rope edge, slides 2-3 beaded edge, as Eka chose)",
+      "slides": [
+        "frame-rope-close.jpg",
+        "frame-bead-stone.jpg + size",
+        "frame-bead-styled.jpg (AI-styled, cropped to remove other brand's book)",
+        "brand slide"
+      ],
+      "caption": "დახვეწილი ბრიტანული დიზაინი Addison Ross-ისგან: მოვერცხლილი ჩარჩო 13 × 18 სმ ფოტოსთვის 🤍\n—\nRefined British design by Addison Ross: a silver-plated frame for 13 × 18 cm (5 × 7 in) photos 🤍\n\n#edityourhome #homedecor #interiorstyling #giftideas #tbilisi",
+      "status": "published 2026-12-15 (IG media 17978708373156916, AI label on; FB post 1544906888700183_122105529075576719)"
     }
-   ],
-   "texts": [
-    "A little brightness",
-    "Simple tables, softly shining"
-   ],
-   "end": [
-    "Curated pieces",
-    "for everyday tables"
-   ],
-   "caption": "ვერცხლის ტალღოვანი ფორმა და დილის სინათლე — მარტივი სუფრა, რომელიც ყოველდღე ნათდება. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nWavy silver and soft morning light — a simple table that brightens every day. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
-   "status": "draft"
-  },
-  {
-   "date": "2026-12-13",
-   "name": "reel-winter-whites",
-   "theme": "winter whites (pearls + berries)",
-   "clips": [
-    {
-     "src": "pearls-v1",
-     "start": 9.0
-    },
-    {
-     "src": "berries-v2",
-     "start": 1.0
-    },
-    {
-     "src": "pearls-10.jpg"
-    },
-    {
-     "src": "berries-3.jpg"
-    },
-    {
-     "src": "bag-v2",
-     "start": 3.0
-    }
-   ],
-   "texts": [
-    "Pearl, frost and silver",
-    "The quiet glow of winter"
-   ],
-   "end": [
-    "Curated pieces",
-    "for winter evenings"
-   ],
-   "caption": "მარგალიტისფერი სითეთრე და ვერცხლის ტალღოვანი ფორმა — ზამთრის საღამოების მშვიდი ნათება სახლში. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nPearly whites and wavy silver — the quiet glow of winter evenings at home. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
-   "status": "draft"
-  },
-  {
-   "date": "2026-12-14",
-   "name": "reel-disco-gold",
-   "theme": "disco",
-   "clips": [
-    {
-     "src": "disco-v6",
-     "start": 0.6
-    },
-    {
-     "src": "disco-v5",
-     "start": 3.2
-    },
-    {
-     "src": "disco-v1",
-     "start": 5.5
-    },
-    {
-     "src": "disco-v4",
-     "start": 2.0
-    },
-    {
-     "src": "bag-19.jpg"
-    }
-   ],
-   "texts": [
-    "Little mirrors, golden light",
-    "Ready for the New Year"
-   ],
-   "end": [
-    "Curated pieces",
-    "for festive evenings"
-   ],
-   "caption": "სარკისებრი ვერცხლი და ოქროსფერი ანარეკლები — საახალწლო საღამოების მშვიდი ბრწყინვალება სახლში. ✨\nშეკვეთისთვის მოგვწერეთ 📧\n—\nMirror-bright silver and golden reflections — a quiet sparkle for New Year evenings at home. ✨\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
-   "status": "draft"
-  },
-  {
-   "date": "2026-12-15",
-   "name": "reel-pearl-evening",
-   "theme": "pearls",
-   "clips": [
-    {
-     "src": "pearls-v2",
-     "start": 11.0
-    },
-    {
-     "src": "pearls-7.jpg"
-    },
-    {
-     "src": "pearls-v1",
-     "start": 14.5
-    },
-    {
-     "src": "pearls-1.jpg"
-    },
-    {
-     "src": "bag-17.jpg"
-    }
-   ],
-   "texts": [
-    "Pearl light, slowly poured",
-    "Silver that holds the glow"
-   ],
-   "end": [
-    "Curated pieces",
-    "for quiet evenings"
-   ],
-   "caption": "მარგალიტის რბილი შუქი და ვერცხლის ტალღოვანი ფორმა — მშვიდი საღამოები, როცა სახლი თავისით ნათდება. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nSoft pearl light and wavy silver — quiet evenings when the home glows on its own. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
-   "status": "draft"
-  },
-  {
-   "date": "2026-12-15",
-   "name": "reel-silver-frames",
-   "theme": "frames",
-   "clips": [
-    {
-     "src": "frames-1.jpg"
-    },
-    {
-     "src": "frames-2.jpg"
-    },
-    {
-     "src": "frames-4.jpg"
-    },
-    {
-     "src": "frames-3.jpg"
-    }
-   ],
-   "texts": [
-    "Little stories, softly framed",
-    "Silver around your memories"
-   ],
-   "end": [
-    "Curated pieces",
-    "for treasured moments"
-   ],
-   "caption": "მოვერცხლილი ჩარჩოები იმ წამებისთვის, რომლებიც გულთან ახლოს გინდა — მშვიდი ნათება თაროზე, მაგიდაზე ან საჩუქრად საყვარელი ადამიანისთვის. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nSilver-plated frames for the moments you hold close — a quiet glow on a shelf, a desk, or as a gift for someone dear. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
-   "status": "dropped 2026-12-15: Eka wants a carousel instead"
-  },
-  {
-   "date": "2026-12-15",
-   "name": "reel-silver-shelf",
-   "theme": "shelf",
-   "clips": [
-    {
-     "src": "shelf-v1",
-     "start": 0.4
-    },
-    {
-     "src": "shelf-3.jpg"
-    },
-    {
-     "src": "shelf-v2",
-     "start": 1.0
-    },
-    {
-     "src": "shelf-4.jpg"
-    },
-    {
-     "src": "shelf-5.jpg"
-    }
-   ],
-   "texts": [
-    "Warm light, quiet shelves",
-    "Silver, shaped like petals"
-   ],
-   "end": [
-    "Curated pieces",
-    "for a cozy home"
-   ],
-   "caption": "ფურცლებივით გაშლილი ვერცხლი, სანთლის თბილი შუქი და მშვიდი თაროები — პატარა დეტალები, რომლებიც სახლს სითბოს მატებს. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nSilver that opens like petals, warm candlelight and quiet shelves — small details that make a home feel warm. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
-   "status": "draft",
-   "pace": "slowed at Eka request: 3.7 s clips, 0.8 s crossfades, both videos at 0.45x slow motion, 17.3 s"
-  },
-  {
-   "date": "2026-12-16",
-   "name": "reel-winter-table",
-   "theme": "berries",
-   "clips": [
-    {
-     "src": "berries-v2",
-     "start": 4.2
-    },
-    {
-     "src": "berries-1.jpg"
-    },
-    {
-     "src": "berries-v1",
-     "start": 6.5
-    },
-    {
-     "src": "berries-v4",
-     "start": 5.5
-    },
-    {
-     "src": "bag-11.jpg"
-    }
-   ],
-   "texts": [
-    "Silver, dressed for winter",
-    "Evenings worth lingering over"
-   ],
-   "end": [
-    "Curated pieces",
-    "for the winter table"
-   ],
-   "caption": "ვერცხლის ტალღოვანი ფორმა ზამთრის სუფრაზე — მშვიდი საღამოები, რომლებშიც დრო ნელა მიდის. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nWavy silver for the winter table — quiet evenings where time slows down. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
-   "status": "draft"
-  },
-  {
-   "date": "2026-12-17",
-   "name": "reel-pearl-sparkle",
-   "theme": "winter whites (pearls + disco)",
-   "clips": [
-    {
-     "src": "pearls-v2",
-     "start": 3.0
-    },
-    {
-     "src": "disco-v3",
-     "start": 1.5
-    },
-    {
-     "src": "pearls-8.jpg"
-    },
-    {
-     "src": "disco-v5",
-     "start": 6.0
-    },
-    {
-     "src": "pearls-5.jpg"
-    }
-   ],
-   "texts": [
-    "Pearls and little mirrors",
-    "A softer kind of sparkle"
-   ],
-   "end": [
-    "Curated pieces",
-    "for winter celebrations"
-   ],
-   "caption": "მარგალიტის რბილი ნათება და პატარა სარკეები ვერცხლის ტალღოვან ფორმაში — ზამთრის დღესასწაულების მშვიდი ბრწყინვალება. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nSoft pearl light and little mirrors in waves of silver — a quieter kind of festive sparkle. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #interiorstyling #cozyhome #tbilisi",
-   "status": "draft"
-  },
-  {
-   "date": "2026-12-17",
-   "name": "reel-more-spice",
-   "theme": "spices (spice carousel, supplier photos) — TikTok-style fast cuts + effects, English text (v2 at Eka request), made at Eka's request",
-   "clips": [
-    {
-     "src": "card"
-    },
-    {
-     "src": "spices-3-marble.jpg"
-    },
-    {
-     "src": "spices-2-shelf.jpg"
-    },
-    {
-     "src": "spices-4-dark.jpg"
-    },
-    {
-     "src": "spices-5-studio.jpg"
-    },
-    {
-     "src": "spices-1-chilli.jpg"
-    }
-   ],
-   "texts": [
-    "What does your New Year table need?",
-    "Spices.",
-    "Spices…",
-    "And more spices.",
-    "More spice, more flavour."
-   ],
-   "end": [
-    "Curated pieces",
-    "for festive tables"
-   ],
-   "caption": "საახალწლო სუფრის საიდუმლო მარტივია — მეტი სპაისი, მეტი გემო. ✨ ყველა სანელებელი ერთ ადგილას, ხელის ერთი მოძრაობით. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nThe secret of the New Year table is simple: more spice, more flavour. ✨ Every spice in one place, one spin away. 🤍\nMessage us to order 📧\n\n#edityourhome #kitchendecor #newyeartable #cozyhome #tbilisi",
-   "status": "draft",
-   "effects": [
-    "white flash cuts",
-    "zoom-blur transitions",
-    "punch shake",
-    "warm light leak",
-    "word-by-word text",
-    "falling snow over all shots (v4; Eka did not like the sparklers, removed)"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "name": "reel-fresh-table",
-   "theme": "lemons",
-   "clips": [
-    {
-     "src": "lemons-v3",
-     "start": 4.0
-    },
-    {
-     "src": "lemons-2.jpg"
-    },
-    {
-     "src": "lemons-v1",
-     "start": 0.6
-    },
-    {
-     "src": "lemons-v4",
-     "start": 5.2
-    },
-    {
-     "src": "lemons-3.jpg"
-    }
-   ],
-   "texts": [
-    "Something fresh for the table",
-    "Every day, a little golden"
-   ],
-   "end": [
-    "Curated pieces",
-    "for bright mornings"
-   ],
-   "caption": "ორი ლიმონი ვერცხლის ტალღოვან ფორმაზე — ცოტა სიახლე და ოქროსფერი ნათება ყოველდღიურ სუფრაზე. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nTwo lemons on waves of silver — a little freshness and golden glow for the everyday table. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #tablesetting #cozyhome #tbilisi",
-   "status": "draft"
-  },
-  {
-   "date": "2026-12-19",
-   "name": "reel-mirror-light",
-   "theme": "disco",
-   "clips": [
-    {
-     "src": "disco-v3",
-     "start": 4.2
-    },
-    {
-     "src": "disco-v1",
-     "start": 2.0
-    },
-    {
-     "src": "disco-v4",
-     "start": 4.6
-    },
-    {
-     "src": "disco-v6",
-     "start": 1.8
-    },
-    {
-     "src": "bag-21.jpg"
-    }
-   ],
-   "texts": [
-    "Small mirrors, long evenings",
-    "Let the light do the rest"
-   ],
-   "end": [
-    "Curated pieces",
-    "for New Year nights"
-   ],
-   "caption": "პატარა სარკისებრი ბურთები ვერცხლის ტალღოვან ფორმაში — თბილი ოქროსფერი ანარეკლები გრძელი საახალწლო საღამოებისთვის. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nLittle mirrors in waves of silver — warm golden reflections for long New Year evenings. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #newyeardecor #cozyhome #tbilisi",
-   "status": "draft",
-   "note": "v2: last clip swapped to bag-21 (ivory bag + black gift box, Eka's photo, at her request); Eka said no to publishing for now"
-  },
-  {
-   "date": "2026-12-20",
-   "name": "reel-silver-frost",
-   "theme": "winter whites (pearls + berries)",
-   "clips": [
-    {
-     "src": "berries-v3",
-     "start": 1.0
-    },
-    {
-     "src": "pearls-9.jpg"
-    },
-    {
-     "src": "pearls-v1",
-     "start": 9.0
-    },
-    {
-     "src": "berries-7.jpg"
-    },
-    {
-     "src": "bag-20.jpg"
-    }
-   ],
-   "texts": [
-    "Frost outside, silver within",
-    "Gentle light for the longest nights"
-   ],
-   "end": [
-    "Curated pieces",
-    "for winter evenings"
-   ],
-   "caption": "ვერცხლის ტალღოვანი ფორმა, მარგალიტისფერი ნათება და ზამთრის სიმშვიდე — ყველაზე გრძელი ღამეებისთვის, თბილ სახლში. 🤍\nშეკვეთისთვის მოგვწერეთ 📧\n—\nSilver in soft waves, a pearly glow and the calm of winter — for the longest nights, in a warm home. 🤍\nMessage us to order 📧\n\n#edityourhome #homedecor #winterdecor #cozyhome #tbilisi",
-   "status": "draft"
-  }
- ],
- "carousels": [
-  {
-   "date": "2026-12-15",
-   "name": "carousel-frame",
-   "product": "Addison Ross silver-plated 5x7 frame (slide 1 rope edge, slides 2-3 beaded edge, as Eka chose)",
-   "slides": [
-    "frame-rope-close.jpg",
-    "frame-bead-stone.jpg + size",
-    "frame-bead-styled.jpg (AI-styled, cropped to remove other brand's book)",
-    "brand slide"
-   ],
-   "caption": "დახვეწილი ბრიტანული დიზაინი Addison Ross-ისგან: მოვერცხლილი ჩარჩო 13 × 18 სმ ფოტოსთვის 🤍\n—\nRefined British design by Addison Ross: a silver-plated frame for 13 × 18 cm (5 × 7 in) photos 🤍\n\n#edityourhome #homedecor #interiorstyling #giftideas #tbilisi",
-   "status": "published 2026-12-15 (IG media 17978708373156916, AI label on; FB post 1544906888700183_122105529075576719)"
-  }
- ]
+  ]
 }

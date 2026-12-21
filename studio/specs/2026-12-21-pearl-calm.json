@@ -1,0 +1,12 @@
+{
+  "out": "posts/drafts/2026-12-21-reel-pearl-calm/edit-reel-pearl-calm.mp4",
+  "clip_dur": 3.0,
+  "clips": [
+    {"src": "library/videos/pearls/pearls-v1.mp4", "start": 5.0, "cut_top": 0, "x": 0.5, "text": ["A slow pour", "of pearl"]},
+    {"src": "library/photos/pearls/pearls-10.jpg", "x": 0.5, "zoom": "in"},
+    {"src": "library/videos/pearls/pearls-v2.mp4", "start": 15.0, "cut_top": 0, "x": 0.5},
+    {"src": "library/photos/pearls/pearls-5.jpg", "x": 0.45, "zoom": "out", "text": ["Silver that feels", "like calm"]},
+    {"src": "library/photos/bag/bag-19.jpg", "x": 0.5, "zoom": "in"}
+  ],
+  "end": {"line1": "Curated pieces", "line2": "for calm evenings"}
+}
