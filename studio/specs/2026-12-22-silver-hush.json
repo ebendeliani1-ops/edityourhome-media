@@ -1,0 +1,12 @@
+{
+  "out": "posts/drafts/2026-12-22-reel-silver-hush/edit-reel-silver-hush.mp4",
+  "clip_dur": 3.0,
+  "clips": [
+    {"src": "library/videos/berries/berries-v1.mp4", "start": 1.5, "x": 0.5, "text": ["Hushed light,", "polished silver"]},
+    {"src": "library/photos/berries/berries-3.jpg", "x": 0.5, "zoom": "in"},
+    {"src": "library/videos/berries/berries-v3.mp4", "start": 3.8, "x": 0.5},
+    {"src": "library/photos/berries/berries-5.jpg", "x": 0.4, "zoom": "out", "text": ["Winter, set", "with care"]},
+    {"src": "library/photos/bag/bag-17.jpg", "x": 0.47, "zoom": "in"}
+  ],
+  "end": {"line1": "Curated pieces", "line2": "for quiet winter days"}
+}
