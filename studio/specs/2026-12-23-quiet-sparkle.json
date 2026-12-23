@@ -1,0 +1,12 @@
+{
+  "out": "posts/drafts/2026-12-23-reel-quiet-sparkle/edit-reel-quiet-sparkle.mp4",
+  "clip_dur": 2.9,
+  "clips": [
+    {"src": "library/videos/disco/disco-v4.mp4", "start": 0.8, "cut_top": 0.33, "x": 0.5, "text": ["Light,", "caught in silver"]},
+    {"src": "library/videos/disco/disco-v2-landscape.mp4", "start": 3.0, "dur": 2.4, "cut_top": 0, "x": 0.4},
+    {"src": "library/videos/disco/disco-v5.mp4", "start": 6.0, "cut_top": 0.24, "x": 0.5},
+    {"src": "library/videos/disco/disco-v1.mp4", "start": 6.8, "cut_top": 0, "x": 0.5, "text": ["Counting down,", "softly"]},
+    {"src": "library/photos/bag/bag-20.jpg", "x": 0.36, "zoom": "in"}
+  ],
+  "end": {"line1": "Curated pieces", "line2": "for the last nights of the year"}
+}
