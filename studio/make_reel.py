@@ -39,6 +39,14 @@ def font(name, size):
     return ImageFont.truetype(os.path.join(FONTS, f'Cormorant-{name}.ttf'), size)
 
 
+def is_ka(t):
+    return any('\u10a0' <= ch <= '\u10ff' or '\u1c90' <= ch <= '\u1cbf' for ch in t)
+
+
+def ka_font(size, weight=500):
+    return ImageFont.truetype(os.path.join(FONTS, f'NotoSerifGeorgian-{weight}.ttf'), size)
+
+
 def spaced(draw, text, y, f, fill, spacing):
     widths = [draw.textlength(c, font=f) for c in text]
     total = sum(widths) + spacing * (len(text) - 1)
@@ -58,9 +66,10 @@ def text_png(lines, path):
     shade.putalpha(grad.resize((W, 820)))
     img.alpha_composite(shade, (0, H - 820))
     d = ImageDraw.Draw(img)
-    f = font("400-italic", 96)
     y = H - 300 - 95 * len(lines)
     for ln in lines:
+        # Georgian fonts have no Latin/digits: Georgian lines use Noto Serif Georgian
+        f = ka_font(70) if is_ka(ln) else font("400-italic", 96)
         w = d.textlength(ln, font=f)
         # faint shadow
         d.text(((W - w) / 2 + 2, y + 3), ln, font=f, fill=(40, 30, 20, 110))
@@ -70,7 +79,7 @@ def text_png(lines, path):
     img.save(path)
 
 
-def end_png(line1, line2, path):
+def end_png(line1, line2, path, cta='MESSAGE US TO ORDER'):
     img = Image.new('RGB', (W, H), IVORY)
     d = ImageDraw.Draw(img)
     f1 = font('600-normal', 150)
@@ -80,12 +89,17 @@ def end_png(line1, line2, path):
     w = d.textlength('your home', font=f2)
     d.text(((W - w) / 2, 810), 'your home', font=f2, fill=INK)
     d.line([(W / 2 - 45, 960), (W / 2 + 45, 960)], fill=TAUPE, width=2)
-    f3 = font('400-italic', 62)
     for i, ln in enumerate([line1, line2]):
         if ln:
+            f3 = ka_font(50) if is_ka(ln) else font('400-italic', 62)
             w = d.textlength(ln, font=f3)
             d.text(((W - w) / 2, 1020 + i * 74), ln, font=f3, fill=INK)
-    spaced(d, 'MESSAGE US TO ORDER', 1250, font('600-normal', 24), TAUPE, 9)
+    if is_ka(cta):
+        f4 = ka_font(34, 600)
+        w = d.textlength(cta, font=f4)
+        d.text(((W - w) / 2, 1250), cta, font=f4, fill=TAUPE)
+    else:
+        spaced(d, cta, 1250, font('600-normal', 24), TAUPE, 9)
     img.save(path)
 
 
@@ -147,7 +161,8 @@ def build(spec_path):
         parts.append(out); durs.append(d)
     e = spec.get('end', {})
     ep = os.path.join(tmp, 'end.png')
-    end_png(e.get('line1', 'Curated pieces'), e.get('line2', 'for a cozy home'), ep)
+    end_png(e.get('line1', 'Curated pieces'), e.get('line2', 'for a cozy home'), ep,
+            e.get('cta', 'MESSAGE US TO ORDER'))
     out = os.path.join(tmp, 'end.mp4')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-loop', '1', '-t', '2.8', '-i', ep,
                     '-vf', 'fps=30,format=yuv420p', '-c:v', 'libx264', '-preset', 'veryfast',

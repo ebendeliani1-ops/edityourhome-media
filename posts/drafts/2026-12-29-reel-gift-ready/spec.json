@@ -1,0 +1,35 @@
+{
+  "out": "posts/drafts/2026-12-29-reel-gift-ready/edit-reel-gift-ready.mp4",
+  "clip_dur": 3.4,
+  "xf": 0.6,
+  "clips": [
+    {
+      "src": "library/photos/bag/bag-21.jpg",
+      "x": 0.18,
+      "zoom": "in",
+      "text": [
+        "საჩუქარი უკვე მზადაა"
+      ],
+      "dur": 4.6
+    },
+    {
+      "src": "posts/drafts/2026-12-11-single-gift/edit-single-gift.jpg",
+      "x": 0.5,
+      "zoom": "out"
+    },
+    {
+      "src": "library/photos/bag/bag-11.jpg",
+      "x": 0.82,
+      "zoom": "in",
+      "text": [
+        "საახალწლო საჩუქარი",
+        "სახლისთვის"
+      ]
+    }
+  ],
+  "end": {
+    "line1": "ახალ წელს",
+    "line2": "სითბოთი შეხვდით",
+    "cta": "მოგვწერეთ"
+  }
+}
